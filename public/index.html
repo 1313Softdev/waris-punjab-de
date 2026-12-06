@@ -25,6 +25,84 @@
   <meta name="twitter:description" content="Official Web Platform for Waris Punjab De & Amritpal Singh Khalsa (MP Khadoor Sahib).">
   <meta name="twitter:image" content="/amritpal-singh-khalsa.jpg">
 
+  <!-- Canonical & Agent Discovery Links -->
+  <link rel="canonical" href="https://akalidalwarispunjabde.org/">
+  <link rel="alternate" type="text/plain" href="https://akalidalwarispunjabde.org/llms.txt" title="LLMs.txt">
+  <link rel="alternate" type="text/markdown" href="https://akalidalwarispunjabde.org/" title="Markdown Version">
+
+  <!-- Structured Data (JSON-LD) for Search Engines & AI Agents -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://akalidalwarispunjabde.org/#organization",
+        "name": "Akali Dal Waris Punjab De",
+        "alternateName": ["Waris Punjab De", "ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ"],
+        "url": "https://akalidalwarispunjabde.org/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://akalidalwarispunjabde.org/logo.png"
+        },
+        "email": "contact@akalidalwarispunjabde.org",
+        "telephone": "+91-183-222-1313",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Khadoor Sahib, Amritsar",
+          "addressRegion": "Punjab",
+          "addressCountry": "IN"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "public inquiries",
+          "email": "contact@akalidalwarispunjabde.org",
+          "telephone": "+91-183-222-1313",
+          "availableLanguage": ["Punjabi", "English"]
+        },
+        "sameAs": [
+          "https://www.facebook.com/officialadwpd",
+          "https://www.adwpd.com/register"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://akalidalwarispunjabde.org/#amritpal-singh-khalsa",
+        "name": "Sardar Amritpal Singh Khalsa",
+        "alternateName": "ਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ ਖ਼ਾਲਸਾ",
+        "jobTitle": "Member of Parliament (Lok Sabha), Khadoor Sahib",
+        "image": "https://akalidalwarispunjabde.org/amritpal-singh-khalsa.jpg",
+        "affiliation": {
+          "@id": "https://akalidalwarispunjabde.org/#organization"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://akalidalwarispunjabde.org/#website",
+        "url": "https://akalidalwarispunjabde.org/",
+        "name": "ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ | Waris Punjab De",
+        "inLanguage": ["pa", "en"],
+        "publisher": {
+          "@id": "https://akalidalwarispunjabde.org/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://akalidalwarispunjabde.org/#webpage",
+        "url": "https://akalidalwarispunjabde.org/",
+        "name": "ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ | Waris Punjab De - Amritpal Singh Khalsa",
+        "isPartOf": {
+          "@id": "https://akalidalwarispunjabde.org/#website"
+        },
+        "about": {
+          "@id": "https://akalidalwarispunjabde.org/#organization"
+        },
+        "description": "Official Web Platform for Akali Dal Waris Punjab De & Amritpal Singh Khalsa (MP Khadoor Sahib). Cast your vote, view live real-time supporters registry, latest Punjab news, and official blog."
+      }
+    ]
+  }
+  </script>
+
   <!-- Dynamic Google AdSense / AdMob & Site Verification Meta Tags -->
   <!-- DYNAMIC_AD_META_PLACEHOLDER -->
   
@@ -362,8 +440,8 @@
             </div>
           </div>
 
-          <!-- Vote Submission Form -->
-          <form id="vote-form" class="space-y-6">
+          <!-- Vote Submission Form (WebMCP Annotated) -->
+          <form id="vote-form" class="space-y-6" toolname="submit_support_vote" tooldescription="Submit a public support vote for Amritpal Singh Khalsa and Waris Punjab De with full name, phone number (kept private), city, and stance.">
             
             <!-- Voting Question & Options -->
             <div class="space-y-3">
@@ -541,15 +619,17 @@
             <i data-lucide="refresh-cw" class="w-4 h-4"></i>
           </button>
 
-          <!-- Export Excel & PDF Buttons (Public - No Phone Numbers) -->
-          <button id="export-public-excel-btn" title="Save as Excel (.xlsx)" class="inline-flex items-center gap-1.5 bg-emerald-700/80 hover:bg-emerald-600 text-white text-xs font-bold px-3 py-2 rounded-xl border border-emerald-500/40 transition-colors cursor-pointer">
-            <i data-lucide="file-spreadsheet" class="w-3.5 h-3.5"></i>
-            <span>Excel</span>
-          </button>
-          <button id="export-public-pdf-btn" title="Save as PDF" class="inline-flex items-center gap-1.5 bg-red-800/80 hover:bg-red-700 text-white text-xs font-bold px-3 py-2 rounded-xl border border-red-500/40 transition-colors cursor-pointer">
-            <i data-lucide="file-down" class="w-3.5 h-3.5"></i>
-            <span>PDF</span>
-          </button>
+          <!-- Export Excel & PDF Buttons (Visible ONLY in Admin Mode) -->
+          <div id="live-supporters-admin-export" class="hidden flex items-center gap-2">
+            <button id="export-public-excel-btn" title="Save as Excel (.xlsx)" class="inline-flex items-center gap-1.5 bg-emerald-700/80 hover:bg-emerald-600 text-white text-xs font-bold px-3 py-2 rounded-xl border border-emerald-500/40 transition-colors cursor-pointer">
+              <i data-lucide="file-spreadsheet" class="w-3.5 h-3.5"></i>
+              <span>Excel</span>
+            </button>
+            <button id="export-public-pdf-btn" title="Save as PDF" class="inline-flex items-center gap-1.5 bg-red-800/80 hover:bg-red-700 text-white text-xs font-bold px-3 py-2 rounded-xl border border-red-500/40 transition-colors cursor-pointer">
+              <i data-lucide="file-down" class="w-3.5 h-3.5"></i>
+              <span>PDF</span>
+            </button>
+          </div>
         </div>
       </div>
 
@@ -885,8 +965,15 @@
         </div>
       </div>
 
-      <div class="border-t border-slate-800/80 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <div class="border-t border-slate-800/80 pt-6 flex flex-col lg:flex-row items-center justify-between gap-4 text-xs text-slate-400">
         <p>© 2026 Waris Punjab De. All rights reserved. Website app designed by <a href="https://1313softdev.com/" target="_blank" rel="noopener noreferrer" class="hover:text-kesari-400 transition-colors">1313 Software Developers</a>.</p>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="/about" class="hover:text-kesari-400 transition-colors">About</a>
+          <a href="/contact" class="hover:text-kesari-400 transition-colors">Contact</a>
+          <a href="/terms" class="hover:text-kesari-400 transition-colors">Terms & Privacy</a>
+          <a href="mailto:contact@akalidalwarispunjabde.org" class="text-kesari-400 hover:underline">contact@akalidalwarispunjabde.org</a>
+          <a href="tel:+911832221313" class="hover:text-kesari-400 transition-colors">+91 183 222 1313</a>
+        </div>
         <p class="text-emerald-400 flex items-center gap-1.5">
           <i data-lucide="shield-check" class="w-4 h-4"></i> Secure & Masked: Phone numbers are strictly encrypted & never revealed publicly.
         </p>

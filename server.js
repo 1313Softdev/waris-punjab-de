@@ -16,6 +16,7 @@ const app = express();
 const server = http.createServer(app);
 const PORT = process.env.PORT || 3000;
 const ADMIN_PASSCODE = process.env.ADMIN_PASSCODE;
+const SITE_URL = (process.env.SITE_URL || 'https://akalidalwarispunjabde.org').replace(/\/+$/, '');
 
 // Setup WebSocket Server for Realtime Updates
 const wss = new WebSocketServer({ server });
@@ -618,9 +619,236 @@ app.put('/api/admin/ads', requireAdmin, async (req, res) => {
   }
 });
 
-// Serve frontend SPA with dynamic AdSense / AdMob / Verification Meta Tags
+// ==========================================
+// AGENT-READY ENDPOINTS: robots.txt, sitemap.xml, llms.txt, MCP Server Card
+// ==========================================
+
+app.get('/robots.txt', (req, res) => {
+  res.type('text/plain; charset=utf-8').send([
+    'User-agent: *',
+    'Allow: /',
+    'Disallow: /api/admin/',
+    'Content-Signal: search=yes, ai-input=yes, ai-train=no',
+    '',
+    `Sitemap: ${SITE_URL}/sitemap.xml`,
+    ''
+  ].join('\n'));
+});
+
+app.get('/sitemap.xml', (req, res) => {
+  const today = new Date().toISOString().split('T')[0];
+  const urls = [
+    { loc: `${SITE_URL}/`, priority: '1.0', changefreq: 'hourly' },
+    { loc: `${SITE_URL}/about`, priority: '0.8', changefreq: 'weekly' },
+    { loc: `${SITE_URL}/contact`, priority: '0.7', changefreq: 'monthly' },
+    { loc: `${SITE_URL}/terms`, priority: '0.5', changefreq: 'monthly' },
+    { loc: `${SITE_URL}/privacy`, priority: '0.5', changefreq: 'monthly' },
+    { loc: `${SITE_URL}/llms.txt`, priority: '0.6', changefreq: 'daily' }
+  ];
+
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map(u => `  <url>
+    <loc>${u.loc}</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>${u.changefreq}</changefreq>
+    <priority>${u.priority}</priority>
+  </url>`).join('\n')}
+</urlset>
+`;
+  res.type('application/xml; charset=utf-8').send(xml);
+});
+
+app.get('/llms.txt', async (req, res) => {
+  try {
+    const stats = await db.getVoteStats();
+    const md = [
+      '# Akali Dal Waris Punjab De (ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ)',
+      '',
+      '> Official digital platform for Akali Dal Waris Punjab De and Sardar Amritpal Singh Khalsa (Member of Parliament, Khadoor Sahib, Punjab). Supports live democratic polling, a privacy-first supporters registry (phone numbers strictly never exposed), curated news from 4 leading Punjab outlets, and an official auto-synced blog.',
+      '',
+      '## Key Pages',
+      `- [Home](${SITE_URL}/): Hero overview, democratic support poll, real-time supporters registry, latest Punjab news, and official blog.`,
+      `- [About](${SITE_URL}/about): Mission, Khadoor Sahib mandate (404,430 votes), Nasha Mukti, water rights, and heritage preservation.`,
+      `- [Contact](${SITE_URL}/contact): Official email (contact@akalidalwarispunjabde.org), helpline (+91 183 222 1313), and office details.`,
+      `- [Terms & Privacy](${SITE_URL}/terms): Supporter phone privacy policy and content attribution.`,
+      `- [Join Waris Punjab De](https://www.adwpd.com/register): Official membership registration portal.`,
+      '',
+      '## Live Public APIs & Agent Resources',
+      `- [Supporters Stats](${SITE_URL}/api/stats): Current total votes (${stats.totalVotes}) and top cities.`,
+      `- [Public Supporters Registry](${SITE_URL}/api/votes?page=1&limit=10): Paginated supporters list (strictly excludes phone numbers).`,
+      `- [Latest Punjab News](${SITE_URL}/api/news?source=all): 2 posts each from The Tribune, PTC News, Babushahi News, and Rozana Spokesman.`,
+      `- [Official Blog](${SITE_URL}/api/blog): Manual and social-synced posts (Facebook, Instagram, YouTube).`,
+      `- [MCP Server Card](${SITE_URL}/.well-known/mcp/server-card.json): SEP-1649 machine-readable MCP metadata.`,
+      ''
+    ].join('\n');
+    res.type('text/plain; charset=utf-8').send(md);
+  } catch (err) {
+    res.type('text/plain; charset=utf-8').send('# Akali Dal Waris Punjab De\n');
+  }
+});
+
+// SEP-1649 MCP Server Card
+app.get('/.well-known/mcp/server-card.json', (req, res) => {
+  res.json({
+    serverInfo: {
+      name: 'waris-punjab-de-web',
+      version: '1.0.0',
+      description: 'Official Akali Dal Waris Punjab De digital platform: live support poll, privacy-first supporters registry, Punjab news, and official blog.'
+    },
+    endpoint: `${SITE_URL}/api/mcp`,
+    transport: {
+      type: 'streamable-http',
+      url: `${SITE_URL}/api/mcp`
+    },
+    capabilities: {
+      tools: { listChanged: false },
+      resources: { subscribe: false, listChanged: false }
+    },
+    tools: [
+      {
+        name: 'get_supporters_stats',
+        description: 'Get live vote counts, stance breakdown, and top participating cities.',
+        inputSchema: { type: 'object', properties: {} }
+      },
+      {
+        name: 'search_supporters',
+        description: 'Search public supporters registry by name or city (phone numbers excluded).',
+        inputSchema: {
+          type: 'object',
+          properties: {
+            search: { type: 'string', description: 'Name or city query' },
+            limit: { type: 'number', description: 'Number of records (default 10)' }
+          }
+        }
+      },
+      {
+        name: 'get_latest_news',
+        description: 'Get latest 2 news posts from each of The Tribune, PTC News, Babushahi News, and Rozana Spokesman.',
+        inputSchema: {
+          type: 'object',
+          properties: {
+            source: { type: 'string', enum: ['all', 'tribune', 'ptc', 'babushahi', 'spokesman'] }
+          }
+        }
+      },
+      {
+        name: 'get_blog_posts',
+        description: 'Get published official and social-synced blog posts.',
+        inputSchema: {
+          type: 'object',
+          properties: {
+            platform: { type: 'string', enum: ['all', 'manual', 'facebook', 'instagram', 'youtube'] }
+          }
+        }
+      }
+    ]
+  });
+});
+
+// Minimal Streamable-HTTP JSON-RPC MCP Endpoint
+app.post('/api/mcp', async (req, res) => {
+  const { id, method, params } = req.body || {};
+  try {
+    if (method === 'initialize') {
+      return res.json({
+        jsonrpc: '2.0',
+        id,
+        result: {
+          protocolVersion: '2025-03-26',
+          serverInfo: { name: 'waris-punjab-de-web', version: '1.0.0' },
+          capabilities: { tools: {} }
+        }
+      });
+    }
+    if (method === 'tools/list') {
+      return res.json({
+        jsonrpc: '2.0',
+        id,
+        result: {
+          tools: [
+            { name: 'get_supporters_stats', description: 'Get live vote counts and top cities', inputSchema: { type: 'object', properties: {} } },
+            { name: 'search_supporters', description: 'Search public supporters registry', inputSchema: { type: 'object', properties: { search: { type: 'string' }, limit: { type: 'number' } } } },
+            { name: 'get_latest_news', description: 'Get latest Punjab news (2 per outlet)', inputSchema: { type: 'object', properties: { source: { type: 'string' } } } },
+            { name: 'get_blog_posts', description: 'Get published blog posts', inputSchema: { type: 'object', properties: { platform: { type: 'string' } } } }
+          ]
+        }
+      });
+    }
+    if (method === 'tools/call') {
+      const name = params?.name;
+      const args = params?.arguments || {};
+      let payload = null;
+      if (name === 'get_supporters_stats') payload = await db.getVoteStats();
+      else if (name === 'search_supporters') payload = await db.getVotes({ page: 1, limit: args.limit || 10, search: args.search || '' });
+      else if (name === 'get_latest_news') payload = await newsService.getNews({ source: args.source || 'all' });
+      else if (name === 'get_blog_posts') payload = { posts: await db.getBlogPosts({ platform: args.platform || 'all', status: 'published', limit: 20 }) };
+      else return res.status(404).json({ jsonrpc: '2.0', id, error: { code: -32601, message: `Unknown tool: ${name}` } });
+
+      return res.json({
+        jsonrpc: '2.0',
+        id,
+        result: { content: [{ type: 'text', text: JSON.stringify(payload, null, 2) }] }
+      });
+    }
+    return res.status(400).json({ jsonrpc: '2.0', id, error: { code: -32601, message: 'Method not found' } });
+  } catch (err) {
+    return res.status(500).json({ jsonrpc: '2.0', id, error: { code: -32603, message: err.message } });
+  }
+});
+
+// Clean Routes for About, Contact, Terms & Privacy
+app.get('/about', (req, res) => res.sendFile(path.join(__dirname, 'public', 'about.html')));
+app.get('/contact', (req, res) => res.sendFile(path.join(__dirname, 'public', 'contact.html')));
+app.get(['/terms', '/privacy'], (req, res) => res.sendFile(path.join(__dirname, 'public', 'terms.html')));
+
+// Build Markdown representation for AI agents requesting Accept: text/markdown
+async function buildHomepageMarkdown() {
+  const stats = await db.getVoteStats();
+  const newsData = await newsService.getNews({ source: 'all' });
+  const blogPosts = await db.getBlogPosts({ platform: 'all', status: 'published', limit: 6 });
+
+  const lines = [
+    '# Akali Dal Waris Punjab De (ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ)',
+    '',
+    '> Official digital platform for Akali Dal Waris Punjab De and Sardar Amritpal Singh Khalsa, Member of Parliament from Khadoor Sahib, Punjab (404,430 votes).',
+    '',
+    '## Live Support Poll',
+    `- **Total Recorded Votes**: ${stats.totalVotes}`,
+    `- **Top Cities**: ${(stats.topCities || []).map(c => `${c.city} (${c.count})`).join(', ')}`,
+    `- **Join Membership**: https://www.adwpd.com/register`,
+    '',
+    '## Latest Punjab News (2 per Leading Outlet)',
+    ...(newsData.articles || []).map(a => `- **[${a.source_name}]** [${a.title}](${a.link}) (${a.pub_date})`),
+    '',
+    '## Latest Official & Social Blog Posts',
+    ...(blogPosts || []).map(p => `- **${p.title}** (${p.source_platform}) — ${p.excerpt || ''}`),
+    '',
+    '## Organization & Legal Links',
+    `- [About](${SITE_URL}/about)`,
+    `- [Contact](${SITE_URL}/contact) | Email: contact@akalidalwarispunjabde.org | Tel: +91 183 222 1313`,
+    `- [Terms & Privacy Policy](${SITE_URL}/terms)`,
+    `- [llms.txt](${SITE_URL}/llms.txt)`,
+    `- [MCP Server Card](${SITE_URL}/.well-known/mcp/server-card.json)`,
+    ''
+  ];
+  return lines.join('\n');
+}
+
+// Serve frontend SPA with dynamic AdSense / AdMob / Verification Meta Tags, RFC 8288 Link headers, and Markdown negotiation
 async function serveIndexWithMeta(req, res) {
   try {
+    res.setHeader(
+      'Link',
+      `<${SITE_URL}/llms.txt>; rel="alternate"; type="text/plain", <${SITE_URL}/>; rel="alternate"; type="text/markdown", <${SITE_URL}/.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"`
+    );
+
+    const accept = (req.headers.accept || '').toLowerCase();
+    if (accept.includes('text/markdown') && req.accepts(['text/markdown', 'text/html']) === 'text/markdown') {
+      const md = await buildHomepageMarkdown();
+      return res.type('text/markdown; charset=utf-8').send(md);
+    }
+
     const htmlPath = path.join(__dirname, 'public', 'index.html');
     let html = fs.readFileSync(htmlPath, 'utf-8');
     const settings = await getAdSettings();

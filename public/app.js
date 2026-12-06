@@ -963,6 +963,7 @@ function showAdminDashboard() {
   document.getElementById('admin-login-view')?.classList.add('hidden');
   document.getElementById('admin-dashboard-view')?.classList.remove('hidden');
   document.getElementById('admin-logout-btn')?.classList.remove('hidden');
+  document.getElementById('live-supporters-admin-export')?.classList.remove('hidden');
   loadAdminSocialSources();
   loadAdminBlogList();
   loadAdminSupporters();
@@ -973,6 +974,7 @@ function showAdminDashboard() {
 function adminLogout() {
   adminState.token = '';
   sessionStorage.removeItem('wpd_admin_token');
+  document.getElementById('live-supporters-admin-export')?.classList.add('hidden');
   showAdminLogin();
 }
 
@@ -1715,7 +1717,73 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Initialize Real-time WebSocket + Polling
   initRealtime();
+
+  // Show live-list Excel/PDF export buttons only if Admin session is active
+  if (adminState.token) {
+    document.getElementById('live-supporters-admin-export')?.classList.remove('hidden');
+  }
+
+  // Register WebMCP tools for in-browser AI agents
+  registerWebMcpTools();
 });
+
+function registerWebMcpTools() {
+  if (typeof navigator === 'undefined' || !navigator.modelContext || typeof navigator.modelContext.registerTool !== 'function') {
+    return;
+  }
+
+  try {
+    navigator.modelContext.registerTool({
+      name: 'get_supporters_stats',
+      description: 'Get live total vote count, stance breakdown, and top participating cities for Akali Dal Waris Punjab De.',
+      inputSchema: { type: 'object', properties: {} },
+      execute: async () => {
+        const res = await fetch('/api/stats');
+        return await res.json();
+      }
+    });
+
+    navigator.modelContext.registerTool({
+      name: 'search_supporters',
+      description: 'Search the public supporters registry by name or city (phone numbers are never exposed).',
+      inputSchema: {
+        type: 'object',
+        properties: {
+          search: { type: 'string', description: 'Optional name or city filter' },
+          limit: { type: 'number', description: 'Number of records to return (default 10)' }
+        }
+      },
+      execute: async ({ search = '', limit = 10 } = {}) => {
+        const q = new URLSearchParams({ page: 1, limit, search });
+        const res = await fetch(`/api/votes?${q.toString()}`);
+        return await res.json();
+      }
+    });
+
+    navigator.modelContext.registerTool({
+      name: 'get_latest_news_and_blog',
+      description: 'Get the latest Punjab news (2 posts each from The Tribune, PTC News, Babushahi News, Rozana Spokesman) and official blog posts.',
+      inputSchema: {
+        type: 'object',
+        properties: {
+          source: { type: 'string', enum: ['all', 'tribune', 'ptc', 'babushahi', 'spokesman'] }
+        }
+      },
+      execute: async ({ source = 'all' } = {}) => {
+        const [newsRes, blogRes] = await Promise.all([
+          fetch(`/api/news?source=${encodeURIComponent(source)}`),
+          fetch('/api/blog?limit=10')
+        ]);
+        return {
+          news: await newsRes.json(),
+          blog: await blogRes.json()
+        };
+      }
+    });
+  } catch (err) {
+    console.warn('WebMCP registration notice:', err);
+  }
+}
 
 // ==========================================
 // GOOGLE ADSENSE / ADMOB & BANNER ADS
