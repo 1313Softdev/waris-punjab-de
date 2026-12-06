@@ -1,0 +1,109 @@
+/* ========================================================
+   Waris Punjab De - Custom Theme Stylesheet
+   ======================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --kesari: #f59e0b;
+  --kesari-glow: rgba(245, 158, 11, 0.25);
+  --royal-dark: #0a1428;
+}
+
+body {
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050a16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f59e0b;
+}
+
+/* Radio Option Selected State Styling */
+.vote-option-label.selected {
+  border-color: #f59e0b !important;
+  background-color: rgba(245, 158, 11, 0.12) !important;
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.15);
+}
+
+.vote-option-label.selected .radio-circle {
+  border-color: #f59e0b !important;
+}
+
+.vote-option-label.selected .radio-dot {
+  display: block !important;
+}
+
+/* Glowing Pulse Animation */
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(245, 158, 11, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(245, 158, 11, 0.4);
+  }
+}
+
+.glow-card {
+  animation: glowPulse 4s infinite ease-in-out;
+}
+
+/* News Cards Hover Effect */
+.news-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px -8px rgba(10, 20, 40, 0.8), 0 0 20px rgba(245, 158, 11, 0.15);
+  border-color: rgba(245, 158, 11, 0.4);
+}
+
+/* Smooth Table Responsive fit */
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+tbody tr:hover {
+  background-color: rgba(15, 29, 58, 0.7);
+}
+
+/* Gurmukhi text enhance */
+.font-gurmukhi {
+  letter-spacing: 0.01em;
+}
+
+/* Toast Notification Animation */
+.toast-enter {
+  animation: slideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

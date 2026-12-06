@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="pa" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ | Waris Punjab De - Amritpal Singh Khalsa</title>
+  
+  <!-- Meta tags for social and SEO -->
+  <meta name="description" content="Official Web Platform for Waris Punjab De & Amritpal Singh Khalsa (MP Khadoor Sahib). Cast your vote, view live real-time supporters registry, latest Punjab news, and official blog.">
+  <meta name="keywords" content="Waris Punjab De, Amritpal Singh Khalsa, Khadoor Sahib MP, Akali Dal Waris Punjab De, Punjab News, Sikh Diaspora, Independent Punjab">
+  <meta name="author" content="Waris Punjab De">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0a1428">
+
+  <!-- Open Graph / Facebook / WhatsApp Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ | Waris Punjab De">
+  <meta property="og:title" content="ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ | Waris Punjab De - Amritpal Singh Khalsa">
+  <meta property="og:description" content="Stand with Sardar Amritpal Singh Khalsa & Waris Punjab De. Cast your vote, explore live supporters registry, Punjab news, and official blog.">
+  <meta property="og:image" content="/amritpal-singh-khalsa.jpg">
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ | Waris Punjab De - Amritpal Singh Khalsa">
+  <meta name="twitter:description" content="Official Web Platform for Waris Punjab De & Amritpal Singh Khalsa (MP Khadoor Sahib).">
+  <meta name="twitter:image" content="/amritpal-singh-khalsa.jpg">
+
+  <!-- Dynamic Google AdSense / AdMob & Site Verification Meta Tags -->
+  <!-- DYNAMIC_AD_META_PLACEHOLDER -->
+  
+  <!-- Favicon and Brand Icons -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/logo.png">
+  
+  <!-- Google Fonts: Inter + Noto Sans Gurmukhi -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            kesari: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309'
+            },
+            royal: {
+              800: '#0f1d3a',
+              900: '#0a1428',
+              950: '#050a16'
+            },
+            gold: {
+              400: '#facc15',
+              500: '#eab308',
+              600: '#ca8a04'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans Gurmukhi', 'sans-serif'],
+            gurmukhi: ['Noto Sans Gurmukhi', 'Inter', 'sans-serif'],
+            heading: ['Cinzel', 'Noto Sans Gurmukhi', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- SheetJS for Excel (.xlsx) Export -->
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="bg-royal-950 text-slate-100 min-h-screen flex flex-col font-sans selection:bg-kesari-500 selection:text-royal-950">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-gradient-to-r from-kesari-600 via-amber-500 to-kesari-600 text-royal-950 font-bold text-xs sm:text-sm py-2 px-4 shadow-md text-center flex items-center justify-center gap-2">
+    <span class="inline-block animate-pulse text-base">☬</span>
+    <span>ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ: ਪੰਜਾਬ ਦੀ ਅਣਖ, ਖੁਦਮੁਖਤਿਆਰੀ, ਨਸ਼ਾ ਮੁਕਤੀ ਅਤੇ ਪਾਣੀਆਂ ਦੇ ਹੱਕਾਂ ਦੀ ਆਵਾਜ਼</span>
+    <span class="hidden md:inline text-royal-950/80">• Democratic Mandate of Khadoor Sahib (404,430 Votes)</span>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-40 bg-royal-900/90 backdrop-blur-md border-b border-kesari-500/20 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between gap-4 h-20">
+        
+        <!-- Logo & Brand with Official Emblem -->
+        <a href="#home" class="flex items-center gap-3 group shrink-0">
+          <div class="relative w-11 h-11 flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
+            <img src="/logo.png" alt="Waris Punjab De Official Logo" class="w-full h-full object-contain filter drop-shadow-[0_4px_12px_rgba(245,158,11,0.35)]">
+          </div>
+          <div class="flex flex-col">
+            <div class="flex items-center gap-2">
+              <span class="font-gurmukhi font-extrabold text-lg sm:text-xl xl:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-kesari-400 via-amber-200 to-kesari-400 tracking-wide whitespace-nowrap">
+                ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ
+              </span>
+              <span class="hidden xl:inline-block text-[10px] bg-kesari-500/20 text-kesari-400 border border-kesari-500/30 px-2 py-0.5 rounded-full font-semibold whitespace-nowrap">OFFICIAL</span>
+            </div>
+            <span class="text-[10px] xl:text-xs text-slate-400 font-medium tracking-wider uppercase whitespace-nowrap">Waris Punjab De • Amritpal Singh Khalsa</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-3.5 xl:gap-5 text-xs xl:text-sm font-medium">
+          <a href="#home" class="text-slate-200 hover:text-kesari-400 transition-colors flex items-center gap-1.5 whitespace-nowrap shrink-0">
+            <i data-lucide="home" class="w-4 h-4 shrink-0"></i>
+            <span>ਮੁੱਖ ਪੰਨਾ</span>
+          </a>
+          <a href="#vote-section" class="text-slate-200 hover:text-kesari-400 transition-colors flex items-center gap-1.5 whitespace-nowrap shrink-0">
+            <i data-lucide="vote" class="w-4 h-4 text-kesari-400 shrink-0"></i>
+            <span>ਵੋਟ ਪਾਓ</span>
+          </a>
+          <a href="#supporters-section" class="text-slate-200 hover:text-kesari-400 transition-colors flex items-center gap-1.5 whitespace-nowrap shrink-0">
+            <i data-lucide="users" class="w-4 h-4 shrink-0"></i>
+            <span>ਲਾਈਵ ਸਮਰਥਕ</span>
+          </a>
+          <a href="#news-section" class="text-slate-200 hover:text-kesari-400 transition-colors flex items-center gap-1.5 whitespace-nowrap shrink-0">
+            <i data-lucide="newspaper" class="w-4 h-4 shrink-0"></i>
+            <span>ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ</span>
+          </a>
+          <a href="#blog-section" class="text-slate-200 hover:text-kesari-400 transition-colors flex items-center gap-1.5 whitespace-nowrap shrink-0">
+            <i data-lucide="file-text" class="w-4 h-4 text-kesari-400 shrink-0"></i>
+            <span>ਬਲੌਗ (Blog)</span>
+          </a>
+          <a href="#mission-section" class="text-slate-200 hover:text-kesari-400 transition-colors flex items-center gap-1.5 whitespace-nowrap shrink-0">
+            <i data-lucide="shield" class="w-4 h-4 shrink-0"></i>
+            <span>ਮਿਸ਼ਨ</span>
+          </a>
+        </nav>
+
+        <!-- Action Buttons -->
+        <div class="hidden sm:flex items-center gap-2.5 shrink-0">
+          <a href="https://www.adwpd.com/register" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-3.5 py-2.5 rounded-xl shadow-lg shadow-emerald-600/20 hover:-translate-y-0.5 transition-all text-xs whitespace-nowrap shrink-0">
+            <i data-lucide="user-plus" class="w-3.5 h-3.5 shrink-0"></i>
+            <span>Join Waris Punjab De</span>
+          </a>
+
+          <a href="#vote-section" class="inline-flex items-center gap-1.5 bg-gradient-to-r from-kesari-500 to-amber-500 hover:from-kesari-600 hover:to-amber-600 text-royal-950 font-bold px-4 py-2.5 rounded-xl shadow-lg shadow-kesari-500/25 hover:shadow-kesari-500/40 hover:-translate-y-0.5 transition-all text-xs xl:text-sm whitespace-nowrap shrink-0">
+            <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+            <span>ਵੋਟ ਪਾਓ / Vote</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg bg-royal-800 text-slate-200 hover:text-kesari-400 focus:outline-none">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-800 bg-royal-900/98 px-4 pt-3 pb-6 space-y-3">
+      <a href="#home" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-royal-800 hover:text-kesari-400">ਮੁੱਖ ਪੰਨਾ (Home)</a>
+      <a href="#vote-section" class="mobile-nav-link block px-3 py-2 rounded-lg text-kesari-400 font-semibold hover:bg-royal-800">ਵੋਟ ਪਾਓ / Support Poll</a>
+      <a href="#supporters-section" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-royal-800 hover:text-kesari-400">ਲਾਈਵ ਸਮਰਥਕ (Live Registry)</a>
+      <a href="#news-section" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-royal-800 hover:text-kesari-400">ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ (Leading Outlets)</a>
+      <a href="#blog-section" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-royal-800 hover:text-kesari-400">ਬਲੌਗ ਅਤੇ ਸੋਸ਼ਲ ਫੀਡ (Blog)</a>
+      <a href="#mission-section" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-royal-800 hover:text-kesari-400">ਮਿਸ਼ਨ ਅਤੇ ਵਿਚਾਰਧਾਰਾ (Mission)</a>
+      <div class="pt-2 flex flex-col gap-2">
+        <a href="https://www.adwpd.com/register" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-4 py-2.5 rounded-xl">
+          <i data-lucide="user-plus" class="w-4 h-4"></i> Join Waris Punjab De
+        </a>
+        <a href="#vote-section" class="w-full inline-flex items-center justify-center gap-2 bg-kesari-500 text-royal-950 font-bold px-4 py-2.5 rounded-xl">
+          <i data-lucide="check-circle-2" class="w-4 h-4"></i> ਵੋਟ ਪਾਓ (Cast Your Vote)
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-grow">
+    <!-- ======================================================== -->
+    <!-- HERO SECTION -->
+    <!-- ======================================================== -->
+    <section id="home" class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28 border-b border-kesari-500/10">
+      <!-- Ambient Glow and Traditional Background Pattern -->
+      <div class="absolute inset-0 pointer-events-none opacity-20">
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-kesari-500 rounded-full blur-[140px]"></div>
+        <div class="absolute top-1/2 -right-40 w-96 h-96 bg-blue-600 rounded-full blur-[160px]"></div>
+        <div class="absolute bottom-0 left-1/3 w-80 h-80 bg-amber-400 rounded-full blur-[180px]"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Left Column: Vision & Headline -->
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-kesari-500/10 border border-kesari-500/30 text-kesari-400 text-xs sm:text-sm font-semibold tracking-wide">
+              <span class="text-sm">☬</span>
+              <span>ਸੰਸਦ ਮੈਂਬਰ ਖਡੂਰ ਸਾਹਿਬ • Member of Parliament (Khadoor Sahib)</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+              <span class="font-gurmukhi block text-transparent bg-clip-text bg-gradient-to-r from-kesari-400 via-amber-200 to-kesari-400">
+                ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ
+              </span>
+              <span class="block text-2xl sm:text-3xl lg:text-4xl text-slate-100 font-bold mt-2">
+                Waris Punjab De Movement
+              </span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-gurmukhi">
+              ਸਰਦਾਰ ਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ ਖ਼ਾਲਸਾ ਦੀ ਅਗਵਾਈ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਹੱਕਾਂ, ਨਸ਼ਾ ਮੁਕਤੀ, ਪਾਣੀਆਂ ਦੀ ਰਾਖੀ, ਸੰਵਿਧਾਨਕ ਹੱਕਾਂ ਅਤੇ ਖੁਦਮੁਖਤਿਆਰ ਪੰਜਾਬ ਦੀ ਆਵਾਜ਼ ਬੁਲੰਦ ਕਰੋ। ਆਪਣੇ ਵਿਚਾਰ ਅਤੇ ਸਮਰਥਨ ਦਰਜ ਕਰੋ।
+            </p>
+
+            <p class="text-xs sm:text-sm text-slate-400 max-w-2xl mx-auto lg:mx-0">
+              Stand with Amritpal Singh Khalsa and the democratic aspiration of millions across Punjab and the global Sikh diaspora for self-determination, river waters, and social revival.
+            </p>
+
+            <!-- Real-time Stats Cards -->
+            <div class="grid grid-cols-3 gap-3 pt-2">
+              <div class="bg-royal-900/80 border border-slate-800/80 rounded-2xl p-4 text-center backdrop-blur-sm hover:border-kesari-500/40 transition-colors">
+                <div class="text-2xl sm:text-3xl font-extrabold text-kesari-400" id="hero-total-votes">15+</div>
+                <div class="text-[11px] sm:text-xs text-slate-400 uppercase tracking-wider font-medium mt-1">ਵੋਟਾਂ / Votes</div>
+              </div>
+              <div class="bg-royal-900/80 border border-slate-800/80 rounded-2xl p-4 text-center backdrop-blur-sm hover:border-kesari-500/40 transition-colors">
+                <div class="text-2xl sm:text-3xl font-extrabold text-amber-300" id="hero-support-rate">98.5%</div>
+                <div class="text-[11px] sm:text-xs text-slate-400 uppercase tracking-wider font-medium mt-1">ਸਮਰਥਨ / In Favor</div>
+              </div>
+              <div class="bg-royal-900/80 border border-slate-800/80 rounded-2xl p-4 text-center backdrop-blur-sm hover:border-kesari-500/40 transition-colors">
+                <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400" id="hero-cities-count">50+</div>
+                <div class="text-[11px] sm:text-xs text-slate-400 uppercase tracking-wider font-medium mt-1">ਸ਼ਹਿਰ / Cities</div>
+              </div>
+            </div>
+
+            <!-- Call to Actions -->
+            <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-3 pt-4">
+              <a href="#vote-section" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-gradient-to-r from-kesari-500 via-amber-500 to-kesari-600 text-royal-950 font-extrabold text-base px-7 py-4 rounded-2xl shadow-xl shadow-kesari-500/25 hover:shadow-kesari-500/40 hover:scale-[1.02] transition-all">
+                <i data-lucide="vote" class="w-5 h-5"></i>
+                <span>ਵੋਟ ਪਾਓ • Cast Your Vote Now</span>
+              </a>
+              <a href="https://www.adwpd.com/register" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-base px-6 py-4 rounded-2xl shadow-lg shadow-emerald-600/25 hover:scale-[1.02] transition-all">
+                <i data-lucide="user-plus" class="w-5 h-5"></i>
+                <span>Join Waris Punjab De</span>
+              </a>
+              <a href="#supporters-section" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-royal-800/90 hover:bg-royal-800 text-slate-200 font-semibold text-base px-6 py-4 rounded-2xl border border-slate-700/80 hover:border-kesari-500/40 transition-all">
+                <i data-lucide="list-ordered" class="w-5 h-5 text-kesari-400"></i>
+                <span>ਲਾਈਵ ਸੂਚੀ ਦੇਖੋ • Live Registry</span>
+              </a>
+            </div>
+            
+            <div class="flex items-center justify-center lg:justify-start gap-4 text-xs text-slate-400 pt-2">
+              <span class="flex items-center gap-1.5"><i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i> 100% Privacy Protected (No Phone Numbers Displayed)</span>
+              <span class="flex items-center gap-1.5"><i data-lucide="database" class="w-4 h-4 text-kesari-400"></i> MySQL Powered</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Hero Visual Card with Amritpal Singh Khalsa & Waris Punjab De Insignia -->
+          <div class="lg:col-span-5">
+            <div class="relative mx-auto max-w-md lg:max-w-none">
+              
+              <!-- Decorative Border Frame -->
+              <div class="absolute -inset-1.5 bg-gradient-to-r from-kesari-500 via-amber-400 to-kesari-600 rounded-3xl blur opacity-30 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
+              
+              <div class="relative bg-gradient-to-b from-royal-900 via-royal-900 to-royal-950 border border-kesari-500/30 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
+                
+                <!-- Card Header -->
+                <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                  <div class="flex items-center gap-3">
+                    <img src="/logo.png" alt="Waris Punjab De Emblem" class="w-12 h-12 object-contain filter drop-shadow">
+                    <div>
+                      <h3 class="font-gurmukhi font-bold text-lg text-slate-100">ਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ ਖ਼ਾਲਸਾ</h3>
+                      <p class="text-xs text-kesari-400 font-medium">ਮੁਖੀ: ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ • ਸਾਂਸਦ ਖਡੂਰ ਸਾਹਿਬ</p>
+                    </div>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center gap-1">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> ELECTED MP
+                  </span>
+                </div>
+
+                <!-- Portrait / Representation Frame -->
+                <div class="relative rounded-2xl overflow-hidden bg-royal-950 border border-kesari-500/30 aspect-[4/3] group shadow-xl">
+                  <img src="/amritpal-singh-khalsa.jpg" alt="ਸਰਦਾਰ ਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ ਖ਼ਾਲਸਾ - Bhai Amritpal Singh Khalsa" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
+                  <div class="absolute inset-0 bg-gradient-to-t from-royal-950 via-royal-950/55 to-transparent"></div>
+                  <div class="absolute bottom-0 inset-x-0 p-4 sm:p-5 text-center">
+                    <h4 class="font-gurmukhi font-extrabold text-xl text-amber-200 drop-shadow">ਸਰਦਾਰ ਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ</h4>
+                    <p class="text-xs text-slate-200 mt-0.5 font-semibold drop-shadow">Bhai Amritpal Singh Khalsa</p>
+                    <p class="text-[11px] sm:text-xs text-slate-200/90 mt-1.5 italic font-gurmukhi drop-shadow">
+                      "ਜਦ ਤੱਕ ਪੰਜਾਬ ਕੋਲ ਆਪਣੀ ਹੋਣੀ ਦਾ ਫੈਸਲਾ ਆਪ ਕਰਨ ਦਾ ਹੱਕ ਨਹੀਂ, ਸਾਡੀ ਲੜਾਈ ਜਾਰੀ ਰਹੇਗੀ।"
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Mandate Highlights -->
+                <div class="space-y-2.5 text-xs text-slate-300">
+                  <div class="flex items-center justify-between p-2.5 rounded-xl bg-royal-800/60 border border-slate-800">
+                    <span class="text-slate-400 flex items-center gap-1.5"><i data-lucide="award" class="w-4 h-4 text-kesari-400"></i> 2024 Lok Sabha Victory</span>
+                    <span class="font-bold text-slate-200">404,430 Votes</span>
+                  </div>
+                  <div class="flex items-center justify-between p-2.5 rounded-xl bg-royal-800/60 border border-slate-800">
+                    <span class="text-slate-400 flex items-center gap-1.5"><i data-lucide="map-pin" class="w-4 h-4 text-kesari-400"></i> Constituency</span>
+                    <span class="font-bold text-slate-200">Khadoor Sahib (ਖਡੂਰ ਸਾਹਿਬ)</span>
+                  </div>
+                  <div class="flex items-center justify-between p-2.5 rounded-xl bg-royal-800/60 border border-slate-800">
+                    <span class="text-slate-400 flex items-center gap-1.5"><i data-lucide="heart-handshake" class="w-4 h-4 text-kesari-400"></i> Key Resolution</span>
+                    <span class="font-bold text-kesari-400">Anandpur Sahib Resolution</span>
+                  </div>
+                </div>
+
+                <!-- Live Poll Banner Widget -->
+                <div class="p-3 rounded-2xl bg-kesari-500/10 border border-kesari-500/30 text-center">
+                  <span class="text-xs text-kesari-300 font-semibold block mb-1">ਕੀ ਤੁਸੀਂ ਖੁਦਮੁਖਤਿਆਰ ਪੰਜਾਬ ਦੇ ਹੱਕ ਵਿੱਚ ਹੋ?</span>
+                  <a href="#vote-section" class="text-xs text-kesari-400 hover:text-kesari-300 font-bold underline flex items-center justify-center gap-1">
+                    ਵੋਟ ਪਾਉਣ ਲਈ ਇੱਥੇ ਕਲਿੱਕ ਕਰੋ • Click here to vote <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                  </a>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- VOTE & SURVEY SECTION -->
+    <!-- ======================================================== -->
+    <section id="vote-section" class="py-16 lg:py-24 bg-gradient-to-b from-royal-950 via-royal-900 to-royal-950 border-b border-kesari-500/10 relative">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Title -->
+        <div class="text-center space-y-4 mb-12">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-kesari-500/10 border border-kesari-500/30 text-kesari-400 text-xs font-bold uppercase tracking-wider">
+            <i data-lucide="vote" class="w-3.5 h-3.5"></i> Official Democratic Poll
+          </div>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold">
+            <span class="font-gurmukhi block text-slate-100">ਆਪਣੀ ਵੋਟ ਦਰਜ ਕਰੋ</span>
+            <span class="block text-xl sm:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-kesari-400 to-amber-300 mt-2 font-medium">
+              Vote for Amritpal Singh Khalsa & Independent Punjab
+            </span>
+          </h2>
+          <p class="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base font-gurmukhi">
+            ਕੀ ਤੁਸੀਂ ਸਰਦਾਰ ਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ ਖ਼ਾਲਸਾ ਅਤੇ ਪੰਜਾਬ ਦੀ ਖੁਦਮੁਖਤਿਆਰੀ / ਅਜ਼ਾਦੀ ਦੇ ਸੰਕਲਪ ਨਾਲ ਸਹਿਮਤ ਹੋ? ਆਪਣਾ ਨਾਮ, ਫ਼ੋਨ ਨੰਬਰ ਅਤੇ ਸ਼ਹਿਰ ਦਰਜ ਕਰਕੇ ਪੰਜਾਬ ਦੇ ਹੱਕ ਵਿੱਚ ਆਪਣੀ ਆਵਾਜ਼ ਬੁਲੰਦ ਕਰੋ।
+          </p>
+        </div>
+
+        <!-- Voting Card Container -->
+        <div class="bg-royal-900/90 border border-kesari-500/30 rounded-3xl p-6 sm:p-10 shadow-2xl backdrop-blur-md relative overflow-hidden">
+          
+          <!-- Privacy Guarantee Badge -->
+          <div class="mb-8 p-4 rounded-2xl bg-royal-800/80 border border-slate-700/80 flex items-start sm:items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+              <i data-lucide="lock" class="w-5 h-5"></i>
+            </div>
+            <div class="text-xs sm:text-sm">
+              <span class="font-bold text-emerald-400">ਗੁਪਤਤਾ ਦੀ ਪੂਰੀ ਗਰੰਟੀ (Strict Privacy Notice):</span>
+              <p class="text-slate-300 mt-0.5">
+                ਤੁਹਾਡਾ ਫ਼ੋਨ ਨੰਬਰ ਸਿਰਫ਼ ਤਸਦੀਕ ਲਈ ਸੁਰੱਖਿਅਤ ਡਾਟਾਬੇਸ ਵਿੱਚ ਰੱਖਿਆ ਜਾਵੇਗਾ। <strong>ਵੈੱਬਸਾਈਟ 'ਤੇ ਸਿਰਫ਼ ਤੁਹਾਡਾ ਨਾਮ ਅਤੇ ਸ਼ਹਿਰ ਹੀ ਪ੍ਰਦਰਸ਼ਿਤ ਹੋਵੇਗਾ, ਫ਼ੋਨ ਨੰਬਰ ਕਦੇ ਵੀ ਦਿਖਾਇਆ ਨਹੀਂ ਜਾਵੇਗਾ।</strong>
+              </p>
+            </div>
+          </div>
+
+          <!-- Vote Submission Form -->
+          <form id="vote-form" class="space-y-6">
+            
+            <!-- Voting Question & Options -->
+            <div class="space-y-3">
+              <label class="block text-sm sm:text-base font-bold text-slate-100 font-gurmukhi">
+                1. ਤੁਹਾਡੀ ਚੋਣ / Your Vote Decision <span class="text-kesari-400">*</span>
+              </label>
+              
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                
+                <label class="relative flex flex-col p-4 rounded-2xl border-2 border-kesari-500 bg-kesari-500/10 cursor-pointer hover:bg-kesari-500/20 transition-all vote-option-label">
+                  <input type="radio" name="vote_choice" value="Yes - Independent Punjab" checked class="sr-only">
+                  <div class="flex items-center justify-between mb-2">
+                    <span class="w-5 h-5 rounded-full border-2 border-kesari-400 flex items-center justify-center radio-circle">
+                      <span class="w-2.5 h-2.5 rounded-full bg-kesari-400 radio-dot"></span>
+                    </span>
+                    <span class="text-xs font-bold px-2 py-0.5 rounded-full bg-kesari-500/30 text-kesari-300">ਸਰਵੋਤਮ ਚੋਣ</span>
+                  </div>
+                  <span class="font-gurmukhi font-bold text-slate-100 text-sm sm:text-base">ਹਾਂ, ਖੁਦਮੁਖਤਿਆਰ ਪੰਜਾਬ</span>
+                  <span class="text-xs text-slate-300 mt-1">Full support for Amritpal Singh Khalsa & Independent Punjab</span>
+                </label>
+
+                <label class="relative flex flex-col p-4 rounded-2xl border-2 border-slate-700 bg-royal-800/50 cursor-pointer hover:bg-royal-800 transition-all vote-option-label">
+                  <input type="radio" name="vote_choice" value="Yes - Federal Autonomy & Water Rights" class="sr-only">
+                  <div class="flex items-center justify-between mb-2">
+                    <span class="w-5 h-5 rounded-full border-2 border-slate-500 flex items-center justify-center radio-circle">
+                      <span class="w-2.5 h-2.5 rounded-full bg-kesari-400 radio-dot hidden"></span>
+                    </span>
+                    <span class="text-xs font-bold px-2 py-0.5 rounded-full bg-blue-500/20 text-blue-300">ਆਨੰਦਪੁਰ ਮਤਾ</span>
+                  </div>
+                  <span class="font-gurmukhi font-bold text-slate-100 text-sm sm:text-base">ਸੰਘੀ ਖੁਦਮੁਖਤਿਆਰੀ</span>
+                  <span class="text-xs text-slate-300 mt-1">Anandpur Sahib Resolution, State Rights & Water Protection</span>
+                </label>
+
+                <label class="relative flex flex-col p-4 rounded-2xl border-2 border-slate-700 bg-royal-800/50 cursor-pointer hover:bg-royal-800 transition-all vote-option-label">
+                  <input type="radio" name="vote_choice" value="Support Khadoor Sahib MP & Prisoner Rights" class="sr-only">
+                  <div class="flex items-center justify-between mb-2">
+                    <span class="w-5 h-5 rounded-full border-2 border-slate-500 flex items-center justify-center radio-circle">
+                      <span class="w-2.5 h-2.5 rounded-full bg-kesari-400 radio-dot hidden"></span>
+                    </span>
+                    <span class="text-xs font-bold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300">ਬੰਦੀ ਸਿੰਘ ਰਿਹਾਈ</span>
+                  </div>
+                  <span class="font-gurmukhi font-bold text-slate-100 text-sm sm:text-base">ਸੰਸਦੀ ਫਤਵਾ ਅਤੇ ਰਿਹਾਈ</span>
+                  <span class="text-xs text-slate-300 mt-1">Respect democratic mandate & immediate release of MP</span>
+                </label>
+
+              </div>
+            </div>
+
+            <!-- Form Grid: Name, Phone, City -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              
+              <!-- Full Name -->
+              <div>
+                <label for="voter-name" class="block text-xs sm:text-sm font-semibold text-slate-200 mb-1.5 font-gurmukhi">
+                  ਪੂਰਾ ਨਾਮ / Full Name <span class="text-kesari-400">*</span>
+                </label>
+                <div class="relative">
+                  <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                    <i data-lucide="user" class="w-4 h-4"></i>
+                  </div>
+                  <input type="text" id="voter-name" name="name" required placeholder="ਜਿਵੇਂ: ਹਰਪ੍ਰੀਤ ਸਿੰਘ / Harpreet Singh" class="w-full bg-royal-950 border border-slate-700 rounded-xl pl-10 pr-4 py-3 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400 focus:ring-1 focus:ring-kesari-400 transition-colors">
+                </div>
+                <p class="text-[11px] text-slate-400 mt-1 font-gurmukhi">ਵੈੱਬਸਾਈਟ 'ਤੇ ਦਿਖਾਇਆ ਜਾਵੇਗਾ</p>
+              </div>
+
+              <!-- Phone Number (SECURE) -->
+              <div>
+                <label for="voter-phone" class="block text-xs sm:text-sm font-semibold text-slate-200 mb-1.5 font-gurmukhi">
+                  ਫ਼ੋਨ ਨੰਬਰ / Phone Number <span class="text-kesari-400">*</span>
+                </label>
+                <div class="relative">
+                  <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                    <i data-lucide="phone" class="w-4 h-4"></i>
+                  </div>
+                  <input type="tel" id="voter-phone" name="phone" required placeholder="+91 98140-XXXXX" class="w-full bg-royal-950 border border-slate-700 rounded-xl pl-10 pr-4 py-3 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400 focus:ring-1 focus:ring-kesari-400 transition-colors">
+                </div>
+                <p class="text-[11px] text-emerald-400 mt-1 flex items-center gap-1 font-gurmukhi">
+                  <i data-lucide="lock" class="w-3 h-3"></i> ਸਿਰਫ਼ ਗੁਪਤ ਰਹੇਗਾ (ਕਦੇ ਨਹੀਂ ਦਿਖਾਇਆ ਜਾਵੇਗਾ)
+                </p>
+              </div>
+
+              <!-- City / Town -->
+              <div>
+                <label for="voter-city" class="block text-xs sm:text-sm font-semibold text-slate-200 mb-1.5 font-gurmukhi">
+                  ਸ਼ਹਿਰ ਜਾਂ ਪਿੰਡ / City or Town <span class="text-kesari-400">*</span>
+                </label>
+                <div class="relative">
+                  <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                    <i data-lucide="map-pin" class="w-4 h-4"></i>
+                  </div>
+                  <input type="text" id="voter-city" name="city" required placeholder="ਜਿਵੇਂ: ਅੰਮ੍ਰਿਤਸਰ / Amritsar" class="w-full bg-royal-950 border border-slate-700 rounded-xl pl-10 pr-4 py-3 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400 focus:ring-1 focus:ring-kesari-400 transition-colors">
+                </div>
+                <!-- Quick City Suggestion Chips -->
+                <div class="flex flex-wrap gap-1 mt-1.5">
+                  <button type="button" class="city-chip text-[10px] bg-royal-800 hover:bg-kesari-500/20 text-slate-300 hover:text-kesari-300 px-2 py-0.5 rounded border border-slate-700">ਅੰਮ੍ਰਿਤਸਰ</button>
+                  <button type="button" class="city-chip text-[10px] bg-royal-800 hover:bg-kesari-500/20 text-slate-300 hover:text-kesari-300 px-2 py-0.5 rounded border border-slate-700">ਖਡੂਰ ਸਾਹਿਬ</button>
+                  <button type="button" class="city-chip text-[10px] bg-royal-800 hover:bg-kesari-500/20 text-slate-300 hover:text-kesari-300 px-2 py-0.5 rounded border border-slate-700">ਜਲੰਧਰ</button>
+                  <button type="button" class="city-chip text-[10px] bg-royal-800 hover:bg-kesari-500/20 text-slate-300 hover:text-kesari-300 px-2 py-0.5 rounded border border-slate-700">ਲੁਧਿਆਣਾ</button>
+                  <button type="button" class="city-chip text-[10px] bg-royal-800 hover:bg-kesari-500/20 text-slate-300 hover:text-kesari-300 px-2 py-0.5 rounded border border-slate-700">Surrey</button>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Optional Message / Slogan -->
+            <div>
+              <label for="voter-message" class="block text-xs sm:text-sm font-semibold text-slate-200 mb-1.5 font-gurmukhi">
+                ਤੁਹਾਡਾ ਸੰਦੇਸ਼ (ਵਿਕਲਪਿਕ) / Optional Message or Slogan
+              </label>
+              <textarea id="voter-message" name="message" rows="2" placeholder="ਪੰਜਾਬ ਦੇ ਹੱਕਾਂ, ਪਾਣੀਆਂ ਜਾਂ ਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ ਜੀ ਲਈ ਕੋਈ ਸੰਦੇਸ਼..." class="w-full bg-royal-950 border border-slate-700 rounded-xl px-4 py-3 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400 focus:ring-1 focus:ring-kesari-400 transition-colors"></textarea>
+            </div>
+
+            <!-- Submit Button & Feedback Status -->
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+              <div id="vote-feedback" class="text-sm font-medium hidden"></div>
+
+              <button type="submit" id="submit-vote-btn" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-kesari-500 via-amber-500 to-kesari-600 hover:from-kesari-600 hover:to-amber-600 text-royal-950 font-extrabold text-base px-10 py-4 rounded-xl shadow-lg shadow-kesari-500/25 hover:shadow-kesari-500/40 transition-all cursor-pointer">
+                <i data-lucide="check-circle" class="w-5 h-5"></i>
+                <span id="submit-btn-text">ਵੋਟ ਦਰਜ ਕਰੋ / Submit Vote</span>
+              </button>
+            </div>
+
+          </form>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- REAL-TIME SUPPORTERS & VOTERS REGISTRY -->
+    <!-- ======================================================== -->
+    <section id="supporters-section" class="py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-kesari-500/10">
+      
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold uppercase tracking-wider mb-2">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+            <span>Real-time Live Registry (ਲਾਈਵ ਸੂਚੀ)</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-100 font-gurmukhi">
+            ਸਮਰਥਕਾਂ ਅਤੇ ਵੋਟਰਾਂ ਦੀ ਸੂਚੀ
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-1">
+            Realtime updated registry of supporters. Strict Privacy: Phone numbers are kept secure and never exposed.
+          </p>
+        </div>
+
+        <!-- Controls: Page Size Selector (Fit to Page / 10 default / Select for more) & Search -->
+        <div class="flex flex-wrap items-center gap-3">
+          
+          <!-- Show Options: 10 default, select for more (25, 50, 100, All) -->
+          <div class="flex items-center gap-2 bg-royal-900 border border-slate-700/80 rounded-xl px-3 py-2 text-xs text-slate-300">
+            <span class="text-slate-400 font-medium">Show:</span>
+            <select id="page-size-selector" class="bg-royal-950 text-kesari-400 font-bold border border-slate-700 rounded-lg px-2.5 py-1 text-xs focus:outline-none focus:border-kesari-400">
+              <option value="10" selected>10 per page (ਡਿਫਾਲਟ)</option>
+              <option value="25">25 per page</option>
+              <option value="50">50 per page</option>
+              <option value="100">100 per page</option>
+              <option value="all">ਸਾਰੇ ਦੇਖੋ (Show All)</option>
+            </select>
+          </div>
+
+          <!-- Search Filter -->
+          <div class="relative">
+            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+              <i data-lucide="search" class="w-3.5 h-3.5"></i>
+            </div>
+            <input type="text" id="supporter-search" placeholder="ਨਾਮ ਜਾਂ ਸ਼ਹਿਰ ਖੋਜੋ..." class="bg-royal-900 border border-slate-700/80 rounded-xl pl-8 pr-3 py-2 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-kesari-400 w-44 sm:w-56 transition-all">
+          </div>
+
+          <!-- Refresh Button -->
+          <button id="refresh-supporters-btn" title="ਰੀਫ੍ਰੈਸ਼ ਕਰੋ" class="p-2 bg-royal-900 hover:bg-royal-800 text-slate-300 hover:text-kesari-400 border border-slate-700/80 rounded-xl transition-colors cursor-pointer">
+            <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+          </button>
+
+          <!-- Export Excel & PDF Buttons (Public - No Phone Numbers) -->
+          <button id="export-public-excel-btn" title="Save as Excel (.xlsx)" class="inline-flex items-center gap-1.5 bg-emerald-700/80 hover:bg-emerald-600 text-white text-xs font-bold px-3 py-2 rounded-xl border border-emerald-500/40 transition-colors cursor-pointer">
+            <i data-lucide="file-spreadsheet" class="w-3.5 h-3.5"></i>
+            <span>Excel</span>
+          </button>
+          <button id="export-public-pdf-btn" title="Save as PDF" class="inline-flex items-center gap-1.5 bg-red-800/80 hover:bg-red-700 text-white text-xs font-bold px-3 py-2 rounded-xl border border-red-500/40 transition-colors cursor-pointer">
+            <i data-lucide="file-down" class="w-3.5 h-3.5"></i>
+            <span>PDF</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Table Container: Fit To Page with clean card/table layout -->
+      <div class="bg-royal-900/80 border border-slate-800 rounded-3xl overflow-hidden shadow-xl backdrop-blur-sm">
+        
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-sm text-slate-300">
+            <thead class="bg-royal-950/80 text-xs uppercase tracking-wider text-slate-400 border-b border-slate-800 font-gurmukhi">
+              <tr>
+                <th scope="col" class="py-4 px-4 sm:px-6 w-16">ਲੜੀ</th>
+                <th scope="col" class="py-4 px-4 sm:px-6">ਨਾਮ (Name)</th>
+                <th scope="col" class="py-4 px-4 sm:px-6">ਸ਼ਹਿਰ / ਪਿੰਡ (City)</th>
+                <th scope="col" class="py-4 px-4 sm:px-6">ਫੈਸਲਾ / Stance</th>
+                <th scope="col" class="py-4 px-4 sm:px-6 hidden md:table-cell">ਸੰਦੇਸ਼ (Message)</th>
+                <th scope="col" class="py-4 px-4 sm:px-6 text-right">ਦਰਜ ਸਮਾਂ</th>
+              </tr>
+            </thead>
+            <tbody id="supporters-table-body" class="divide-y divide-slate-800/80 font-normal">
+              <!-- Dynamically populated via app.js -->
+              <tr>
+                <td colspan="6" class="text-center py-12 text-slate-400">
+                  <div class="inline-block animate-spin mr-2"><i data-lucide="loader-2" class="w-5 h-5 text-kesari-400"></i></div>
+                  ਲਾਈਵ ਸੂਚੀ ਲੋਡ ਹੋ ਰਹੀ ਹੈ... Loading supporters...
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Table Footer: Pagination & Stats summary -->
+        <div class="bg-royal-950/90 border-t border-slate-800 px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="text-xs text-slate-400" id="pagination-info">
+            ਦਿਖਾਏ ਜਾ ਰਹੇ ਹਨ: <span class="font-bold text-slate-200" id="showing-range">0-10</span> ਕੁੱਲ: <span class="font-bold text-kesari-400" id="total-supporters-count">0</span> ਸਮਰਥਕ
+          </div>
+
+          <!-- Pagination Buttons -->
+          <div class="flex items-center gap-2" id="pagination-controls">
+            <button id="prev-page-btn" disabled class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-royal-700 disabled:opacity-40 disabled:hover:bg-royal-800 text-xs text-slate-200 border border-slate-700 flex items-center gap-1 transition-colors">
+              <i data-lucide="chevron-left" class="w-3.5 h-3.5"></i> ਪਿਛਲਾ (Prev)
+            </button>
+            <div id="page-numbers-container" class="flex items-center gap-1 text-xs">
+              <!-- Dynamically injected page numbers -->
+            </div>
+            <button id="next-page-btn" disabled class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-royal-700 disabled:opacity-40 disabled:hover:bg-royal-800 text-xs text-slate-200 border border-slate-700 flex items-center gap-1 transition-colors">
+              ਅਗਲਾ (Next) <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- LATEST NEWS FROM 5 LEADING PUNJAB WEBSITES -->
+    <!-- ======================================================== -->
+    <section id="news-section" class="py-16 lg:py-24 bg-royal-950/70 border-b border-kesari-500/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header & Live Update Controls -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-kesari-500/10 border border-kesari-500/30 text-kesari-400 text-xs font-bold uppercase tracking-wider mb-2">
+              <i data-lucide="radio" class="w-3.5 h-3.5 text-red-400 animate-pulse"></i>
+              <span>Live News Feed (ਪੰਜਾਬ ਦੀਆਂ 4 ਪ੍ਰਮੁੱਖ ਵੈੱਬਸਾਈਟਾਂ • 2 Posts From Each)</span>
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-100 font-gurmukhi">
+              ਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ ਅਤੇ ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ ਬਾਰੇ ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ
+            </h2>
+            <p class="text-slate-400 text-sm sm:text-base mt-1 font-gurmukhi">
+              ਹਰ ਰੋਜ਼ ਤਾਜ਼ਾ ਲਿੰਕ (Everyday Links): The Tribune, PTC News, Babushahi News ਅਤੇ Rozana Spokesman ਤੋਂ ਹਰੇਕ ਵਿੱਚੋਂ ਸਿਰਫ਼ 2-2 ਮੁੱਖ ਖ਼ਬਰਾਂ।
+            </p>
+          </div>
+
+          <!-- Refresh Live News Button -->
+          <div class="flex items-center gap-3">
+            <button id="refresh-news-btn" class="inline-flex items-center gap-2 bg-royal-800 hover:bg-royal-700 text-slate-200 border border-slate-700 px-4 py-2.5 rounded-xl text-xs font-semibold transition-all">
+              <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-kesari-400" id="news-refresh-icon"></i>
+              <span>ਲਾਈਵ ਖ਼ਬਰਾਂ ਰੀਫ੍ਰੈਸ਼ ਕਰੋ</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 Leading News Outlets Filter Tabs -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-4 scrollbar-none mb-8" id="news-source-filters">
+          <button data-source="all" class="news-filter-btn active whitespace-nowrap px-4 py-2 rounded-xl text-xs font-bold bg-kesari-500 text-royal-950 shadow-md">
+            ਸਾਰੇ ਸਰੋਤ (All - 2 From Each)
+          </button>
+          <button data-source="tribune" class="news-filter-btn whitespace-nowrap px-4 py-2 rounded-xl text-xs font-medium bg-royal-900 hover:bg-royal-800 text-slate-300 border border-slate-800">
+            The Tribune (Punjab) (2)
+          </button>
+          <button data-source="ptc" class="news-filter-btn whitespace-nowrap px-4 py-2 rounded-xl text-xs font-medium bg-royal-900 hover:bg-royal-800 text-slate-300 border border-slate-800">
+            PTC News (2)
+          </button>
+          <button data-source="babushahi" class="news-filter-btn whitespace-nowrap px-4 py-2 rounded-xl text-xs font-medium bg-royal-900 hover:bg-royal-800 text-slate-300 border border-slate-800">
+            Babushahi News (2)
+          </button>
+          <button data-source="spokesman" class="news-filter-btn whitespace-nowrap px-4 py-2 rounded-xl text-xs font-medium bg-royal-900 hover:bg-royal-800 text-slate-300 border border-slate-800">
+            Rozana Spokesman (2)
+          </button>
+        </div>
+
+        <!-- News Cards Grid -->
+        <div id="news-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Dynamically populated via app.js -->
+        </div>
+
+        <!-- Advertisement Container (Rendered when enabled by Admin) -->
+        <div id="public-ad-banner" class="hidden mt-10 bg-royal-900/60 border border-slate-800 rounded-2xl p-4 text-center"></div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- OFFICIAL BLOG & AUTO-SYNCED SOCIAL MEDIA FEED SECTION -->
+    <!-- ======================================================== -->
+    <section id="blog-section" class="py-16 lg:py-24 bg-gradient-to-b from-royal-950 via-royal-900/60 to-royal-950 border-b border-kesari-500/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Blog Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-kesari-500/10 border border-kesari-500/30 text-kesari-400 text-xs font-bold uppercase tracking-wider mb-2">
+              <i data-lucide="rss" class="w-3.5 h-3.5 text-kesari-400"></i>
+              <span>Official Blog & Social Auto-Feed (ਬਲੌਗ ਅਤੇ ਸੋਸ਼ਲ ਪੋਸਟਾਂ)</span>
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-100 font-gurmukhi">
+              ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ ਲੇਟੈਸਟ ਬਲੌਗ
+            </h2>
+            <p class="text-slate-400 text-sm sm:text-base mt-1 font-gurmukhi">
+              ਫੇਸਬੁੱਕ, ਇੰਸਟਾਗ੍ਰਾਮ, ਯੂਟਿਊਬ ਚੈਨਲ ਤੋਂ ਆਟੋਮੈਟਿਕ ਪ੍ਰਕਾਸ਼ਿਤ ਹੋਣ ਵਾਲੀਆਂ ਪੋਸਟਾਂ ਅਤੇ ਐਡਮਿਨ ਵੱਲੋਂ ਲਿਖੇ ਅਧਿਕਾਰਤ ਬਲੌਗ।
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <!-- Search Blog -->
+            <div class="relative">
+              <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+                <i data-lucide="search" class="w-3.5 h-3.5"></i>
+              </div>
+              <input type="text" id="blog-search-input" placeholder="ਬਲੌਗ ਖੋਜੋ..." class="bg-royal-900 border border-slate-700/80 rounded-xl pl-8 pr-3 py-2 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-kesari-400 w-44 sm:w-52">
+            </div>
+          </div>
+        </div>
+
+        <!-- Platform Filter Tabs -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-4 scrollbar-none mb-8" id="blog-platform-filters">
+          <button data-platform="all" class="blog-filter-btn active whitespace-nowrap px-4 py-2 rounded-xl text-xs font-bold bg-kesari-500 text-royal-950 shadow-md cursor-pointer">
+            ਸਾਰੀਆਂ ਪੋਸਟਾਂ (All)
+          </button>
+          <button data-platform="manual" class="blog-filter-btn whitespace-nowrap px-4 py-2 rounded-xl text-xs font-medium bg-royal-900 hover:bg-royal-800 text-slate-300 border border-slate-800 cursor-pointer">
+            ✍️ ਐਡਮਿਨ ਬਲੌਗ (Manual)
+          </button>
+          <button data-platform="youtube" class="blog-filter-btn whitespace-nowrap px-4 py-2 rounded-xl text-xs font-medium bg-royal-900 hover:bg-royal-800 text-slate-300 border border-slate-800 cursor-pointer">
+            ▶️ YouTube
+          </button>
+          <button data-platform="facebook" class="blog-filter-btn whitespace-nowrap px-4 py-2 rounded-xl text-xs font-medium bg-royal-900 hover:bg-royal-800 text-slate-300 border border-slate-800 cursor-pointer">
+            📘 Facebook
+          </button>
+          <button data-platform="instagram" class="blog-filter-btn whitespace-nowrap px-4 py-2 rounded-xl text-xs font-medium bg-royal-900 hover:bg-royal-800 text-slate-300 border border-slate-800 cursor-pointer">
+            📸 Instagram
+          </button>
+        </div>
+
+        <!-- Blog Posts Grid -->
+        <div id="blog-posts-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Dynamically populated via app.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- MISSION & IDEOLOGY SECTION -->
+    <!-- ======================================================== -->
+    <section id="mission-section" class="py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-kesari-500/10 border border-kesari-500/30 text-kesari-400 text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="shield" class="w-3.5 h-3.5"></i> ਮੂਲ ਮਕਸਦ ਅਤੇ ਵਿਚਾਰਧਾਰਾ
+        </div>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-100 font-gurmukhi">
+          ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ ਦੇ ਮੁੱਖ ਸਿਧਾਂਤ
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base font-gurmukhi">
+          ਦੀਪ ਸਿੱਧੂ ਵੱਲੋਂ ਸਥਾਪਿਤ ਅਤੇ ਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ ਵੱਲੋਂ ਅੱਗੇ ਤੋਰੀ ਗਈ ਇਹ ਲਹਿਰ ਪੰਜਾਬ ਦੇ ਅਧਿਕਾਰਾਂ, ਪਛਾਣ ਅਤੇ ਨੌਜਵਾਨੀ ਨੂੰ ਬਚਾਉਣ ਲਈ ਵਚਨਬੱਧ ਹੈ।
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Pillar 1 -->
+        <div class="bg-royal-900/70 border border-slate-800 hover:border-kesari-500/40 rounded-3xl p-6 space-y-4 hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-kesari-500/20 text-kesari-400 flex items-center justify-center font-bold text-xl">
+            <i data-lucide="activity" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-gurmukhi font-bold text-xl text-slate-100">ਨਸ਼ਾ ਮੁਕਤੀ ਲਹਿਰ</h3>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed font-gurmukhi">
+            ਪੰਜਾਬ ਦੀ ਨੌਜਵਾਨੀ ਨੂੰ ਨਸ਼ਿਆਂ ਦੀ ਦਲਦਲ ਵਿੱਚੋਂ ਕੱਢ ਕੇ ਅੰਮ੍ਰਿਤ ਸੰਚਾਰ, ਖੇਡਾਂ, ਗੱਤਕਾ ਅਤੇ ਸਰੀਰਕ ਸੱਭਿਆਚਾਰ ਨਾਲ ਜੋੜਨਾ।
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="bg-royal-900/70 border border-slate-800 hover:border-kesari-500/40 rounded-3xl p-6 space-y-4 hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold text-xl">
+            <i data-lucide="waves" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-gurmukhi font-bold text-xl text-slate-100">ਪੰਜਾਬ ਦੇ ਪਾਣੀਆਂ ਦੀ ਰਾਖੀ</h3>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed font-gurmukhi">
+            ਰਿਪੇਰੀਅਨ ਕਾਨੂੰਨ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੇ ਦਰਿਆਈ ਪਾਣੀਆਂ ਉੱਤੇ ਪੰਜਾਬ ਦਾ ਪੂਰਨ ਹੱਕ ਬਹਾਲ ਕਰਵਾਉਣਾ ਅਤੇ ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਨੂੰ ਬਚਾਉਣਾ।
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="bg-royal-900/70 border border-slate-800 hover:border-kesari-500/40 rounded-3xl p-6 space-y-4 hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-xl">
+            <i data-lucide="book-open" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-gurmukhi font-bold text-xl text-slate-100">ਬੋਲੀ ਅਤੇ ਵਿਰਾਸਤ</h3>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed font-gurmukhi">
+            ਗੁਰਮੁਖੀ ਲਿੱਪੀ, ਮਾਂ ਬੋਲੀ ਪੰਜਾਬੀ, ਸਿੱਖ ਇਤਿਹਾਸ ਅਤੇ ਪੰਜਾਬ ਦੇ ਮਾਣਮੱਤੇ ਵਿਰਸੇ ਨੂੰ ਅਮਰ ਰੱਖਣਾ।
+          </p>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="bg-royal-900/70 border border-slate-800 hover:border-kesari-500/40 rounded-3xl p-6 space-y-4 hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-xl">
+            <i data-lucide="scale" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-gurmukhi font-bold text-xl text-slate-100">ਸੰਵਿਧਾਨਕ ਤੇ ਲੋਕਤੰਤਰੀ ਲੜਾਈ</h3>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed font-gurmukhi">
+            ਖਡੂਰ ਸਾਹਿਬ ਦੇ ਇਤਿਹਾਸਕ ਚੋਣ ਫਤਵੇ ਵਾਂਗ ਲੋਕਤੰਤਰੀ ਢੰਗ ਨਾਲ ਪੰਜਾਬ ਦੀ ਖੁਦਮੁਖਤਿਆਰੀ ਅਤੇ ਬੰਦੀ ਸਿੰਘਾਂ ਦੀ ਰਿਹਾਈ ਲਈ ਸੰਘਰਸ਼।
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ======================================================== -->
+  <!-- FOOTER -->
+  <!-- ======================================================== -->
+  <footer class="bg-royal-950 border-t border-slate-800 text-slate-400 text-xs sm:text-sm py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      
+      <!-- Real-Time Visitors Counter Display in Footer -->
+      <div class="bg-gradient-to-r from-royal-900 via-royal-900/90 to-royal-950 border border-kesari-500/30 rounded-3xl p-6 sm:p-8 shadow-2xl relative overflow-hidden">
+        <div class="absolute -right-10 -bottom-10 w-48 h-48 bg-kesari-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 relative z-10">
+          
+          <div class="space-y-2">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-bold uppercase tracking-wider">
+              <span class="relative flex h-2 w-2">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+              </span>
+              <span>ਰੀਅਲ-ਟਾਈਮ ਲਾਈਵ ਵਿਜ਼ਿਟਰ ਕਾਊਂਟਰ • Real-Time Visitors Counter</span>
+            </div>
+            <h4 class="font-gurmukhi font-bold text-xl text-slate-100">ਵੈੱਬਸਾਈਟ 'ਤੇ ਲਾਈਵ ਸੰਗਤ ਅਤੇ ਕੁੱਲ ਦਰਸ਼ਕ</h4>
+            <p class="text-xs text-slate-400 max-w-xl font-gurmukhi">
+              ਪੰਜਾਬ, ਕੈਨੇਡਾ, ਯੂ.ਕੇ., ਯੂ.ਐੱਸ.ਏ., ਆਸਟ੍ਰੇਲੀਆ ਅਤੇ ਦੁਨੀਆ ਭਰ ਵਿੱਚੋਂ ਅੰਮ੍ਰਿਤਪਾਲ ਸਿੰਘ ਖ਼ਾਲਸਾ ਅਤੇ ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ ਨਾਲ ਜੁੜੀ ਲਾਈਵ ਸੰਗਤ।
+            </p>
+          </div>
+
+          <!-- Counters Display Grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+            
+            <!-- Live Active Online Visitors Right Now -->
+            <div class="bg-royal-950/80 border border-emerald-500/30 rounded-2xl p-4 text-center backdrop-blur-sm shadow-inner relative group hover:border-emerald-400/60 transition-colors">
+              <div class="flex items-center justify-center gap-1.5 text-[11px] text-emerald-400 font-bold uppercase tracking-wider mb-1">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>ਹੁਣੇ ਲਾਈਵ ਆਨਲਾਈਨ</span>
+              </div>
+              <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400 font-mono tracking-tight" id="footer-active-visitors">
+                25
+              </div>
+              <div class="text-[10px] text-slate-400 mt-1">Live Active Now</div>
+            </div>
+
+            <!-- Total Website Visits -->
+            <div class="bg-royal-950/80 border border-kesari-500/30 rounded-2xl p-4 text-center backdrop-blur-sm shadow-inner relative group hover:border-kesari-400/60 transition-colors">
+              <div class="flex items-center justify-center gap-1.5 text-[11px] text-kesari-400 font-bold uppercase tracking-wider mb-1">
+                <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                <span>ਕੁੱਲ ਵਿਜ਼ਿਟਰ</span>
+              </div>
+              <div class="text-3xl sm:text-4xl font-extrabold text-kesari-400 font-mono tracking-tight" id="footer-total-visits">
+                18,451
+              </div>
+              <div class="text-[10px] text-slate-400 mt-1">Total Website Visits</div>
+            </div>
+
+            <!-- Global Coverage -->
+            <div class="col-span-2 sm:col-span-1 bg-royal-950/80 border border-slate-700/60 rounded-2xl p-4 text-center backdrop-blur-sm shadow-inner">
+              <div class="flex items-center justify-center gap-1.5 text-[11px] text-amber-300 font-bold uppercase tracking-wider mb-1">
+                <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+                <span>ਗਲੋਬਲ ਪਹੁੰਚ</span>
+              </div>
+              <div class="text-3xl sm:text-4xl font-extrabold text-slate-100 font-mono tracking-tight">
+                42+
+              </div>
+              <div class="text-[10px] text-slate-400 mt-1">Countries & Regions</div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Main Footer Bar -->
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 flex items-center justify-center shrink-0">
+            <img src="/logo.png" alt="Waris Punjab De Logo" class="w-full h-full object-contain filter drop-shadow">
+          </div>
+          <div>
+            <h4 class="font-gurmukhi font-bold text-base text-slate-100">ਵਾਰਿਸ ਪੰਜਾਬ ਦੇ • Waris Punjab De</h4>
+            <p class="text-xs text-slate-400">Chief: Sardar Amritpal Singh Khalsa, MP Khadoor Sahib</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-6 text-xs">
+          <a href="#home" class="hover:text-kesari-400 transition-colors">ਮੁੱਖ ਪੰਨਾ</a>
+          <a href="#vote-section" class="hover:text-kesari-400 transition-colors">ਵੋਟ ਪਾਓ</a>
+          <a href="https://www.adwpd.com/register" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 font-semibold transition-colors">Join Waris Punjab De</a>
+          <a href="#supporters-section" class="hover:text-kesari-400 transition-colors">ਲਾਈਵ ਸਮਰਥਕ</a>
+          <a href="#news-section" class="hover:text-kesari-400 transition-colors">ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ</a>
+          <a href="#blog-section" class="hover:text-kesari-400 transition-colors">ਬਲੌਗ (Blog)</a>
+          <a href="#mission-section" class="hover:text-kesari-400 transition-colors">ਵਿਚਾਰਧਾਰਾ</a>
+          <a href="#admin" id="footer-open-admin-btn" class="hover:text-kesari-400 transition-colors cursor-pointer">Admin</a>
+        </div>
+      </div>
+
+      <div class="border-t border-slate-800/80 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>© 2026 Waris Punjab De. All rights reserved. Website app designed by <a href="https://1313softdev.com/" target="_blank" rel="noopener noreferrer" class="hover:text-kesari-400 transition-colors">1313 Software Developers</a>.</p>
+        <p class="text-emerald-400 flex items-center gap-1.5">
+          <i data-lucide="shield-check" class="w-4 h-4"></i> Secure & Masked: Phone numbers are strictly encrypted & never revealed publicly.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ======================================================== -->
+  <!-- BLOG POST READER MODAL -->
+  <!-- ======================================================== -->
+  <div id="blog-reader-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="bg-royal-900 border border-kesari-500/30 rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl p-6 sm:p-8 space-y-5 relative">
+      <button id="close-reader-modal-btn" class="absolute top-5 right-5 p-2 rounded-xl bg-royal-800 text-slate-300 hover:text-kesari-400 cursor-pointer">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div id="blog-reader-content" class="space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- ADMIN TOTAL CONTROL PANEL MODAL -->
+  <!-- ======================================================== -->
+  <div id="admin-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-md p-4">
+    <div class="bg-royal-900 border border-kesari-500/40 rounded-3xl max-w-5xl w-full max-h-[92vh] flex flex-col shadow-2xl overflow-hidden">
+      
+      <!-- Modal Header -->
+      <div class="bg-royal-950/90 border-b border-slate-800 px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-kesari-500/20 border border-kesari-500/40 text-kesari-400 flex items-center justify-center">
+            <i data-lucide="shield" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-gurmukhi font-bold text-lg text-slate-100">ਐਡਮਿਨ ਟੋਟਲ ਕੰਟਰੋਲ ਪੈਨਲ (Admin Control)</h3>
+            <p class="text-[11px] text-slate-400">Facebook, Instagram, YouTube Auto-Feed Links & Manual Blog Management</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="admin-logout-btn" class="hidden text-xs bg-red-950/80 hover:bg-red-900 text-red-200 border border-red-700/50 px-3 py-1.5 rounded-lg cursor-pointer">
+            Logout
+          </button>
+          <button id="close-admin-modal-btn" class="p-2 rounded-xl bg-royal-800 text-slate-300 hover:text-kesari-400 cursor-pointer">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 overflow-y-auto flex-grow space-y-6">
+        
+        <!-- 1. ADMIN LOGIN VIEW -->
+        <div id="admin-login-view" class="max-w-md mx-auto py-8 space-y-5 text-center">
+          <div class="w-16 h-16 mx-auto rounded-2xl bg-kesari-500/15 border border-kesari-500/40 flex items-center justify-center text-kesari-400">
+            <i data-lucide="lock" class="w-8 h-8"></i>
+          </div>
+          <div>
+            <h4 class="font-gurmukhi font-bold text-xl text-slate-100">ਐਡਮਿਨ ਲੌਗਇਨ (Admin Authentication)</h4>
+            <p class="text-xs text-slate-400 mt-1">ਬਲੌਗ ਅਤੇ ਸੋਸ਼ਲ ਮੀਡੀਆ ਲਿੰਕਸ ਕੰਟਰੋਲ ਕਰਨ ਲਈ ਪਾਸਕੋਡ ਦਰਜ ਕਰੋ।</p>
+          </div>
+          <form id="admin-login-form" class="space-y-3 text-left">
+            <input type="password" id="admin-passcode-input" required autocomplete="current-password" placeholder="Enter Admin Password" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-4 py-3 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400">
+            <button type="submit" class="w-full bg-gradient-to-r from-kesari-500 to-amber-500 text-royal-950 font-extrabold py-3 rounded-xl shadow-lg hover:from-kesari-600 hover:to-amber-600 transition-all cursor-pointer">
+              ਅਨਲੌਕ ਕਰੋ / Unlock Total Control
+            </button>
+          </form>
+        </div>
+
+        <!-- 2. ADMIN DASHBOARD VIEW -->
+        <div id="admin-dashboard-view" class="hidden space-y-6">
+          
+          <!-- Admin Sub-Tabs -->
+          <div class="flex flex-wrap items-center gap-2 border-b border-slate-800 pb-4">
+            <button data-admin-tab="social" class="admin-tab-btn active px-4 py-2 rounded-xl text-xs font-bold bg-kesari-500 text-royal-950 cursor-pointer">
+              🔗 ਸੋਸ਼ਲ ਫੀਡ ਲਿੰਕ (FB / IG / YT)
+            </button>
+            <button data-admin-tab="editor" class="admin-tab-btn px-4 py-2 rounded-xl text-xs font-medium bg-royal-800 text-slate-300 hover:text-white cursor-pointer">
+              ✍️ ਨਵੀਂ ਬਲੌਗ ਪੋਸਟ (Manual Post)
+            </button>
+            <button data-admin-tab="manage" class="admin-tab-btn px-4 py-2 rounded-xl text-xs font-medium bg-royal-800 text-slate-300 hover:text-white cursor-pointer">
+              📋 ਸਾਰੀਆਂ ਪੋਸਟਾਂ ਮੈਨੇਜ ਕਰੋ (Total Control)
+            </button>
+            <button data-admin-tab="supporters" class="admin-tab-btn px-4 py-2 rounded-xl text-xs font-medium bg-royal-800 text-slate-300 hover:text-white cursor-pointer">
+              👥 ਸਮਰਥਕ ਸੂਚੀ (Supporters)
+            </button>
+            <button data-admin-tab="news" class="admin-tab-btn px-4 py-2 rounded-xl text-xs font-medium bg-royal-800 text-slate-300 hover:text-white cursor-pointer">
+              📰 ਖ਼ਬਰਾਂ (News Links)
+            </button>
+            <button data-admin-tab="ads" class="admin-tab-btn px-4 py-2 rounded-xl text-xs font-medium bg-royal-800 text-slate-300 hover:text-white cursor-pointer">
+              💰 ਵਿਗਿਆਪਨ (AdSense / AdMob)
+            </button>
+          </div>
+
+          <!-- TAB A: SOCIAL MEDIA AUTO-FEED LINKS -->
+          <div id="admin-tab-social" class="admin-tab-panel space-y-6">
+            <div class="bg-royal-950/70 border border-slate-800 rounded-2xl p-5 space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <h4 class="font-gurmukhi font-bold text-base text-kesari-400">ਸੋਸ਼ਲ ਮੀਡੀਆ ਲਿੰਕ ਫੀਡ ਕਰੋ (One-Time Setup)</h4>
+                  <p class="text-xs text-slate-400">ਇੱਕ ਵਾਰ Facebook, Instagram ਜਾਂ YouTube ਚੈਨਲ ਦਾ ਲਿੰਕ ਸੇਵ ਕਰੋ — ਸਿਸਟਮ ਆਪਣੇ ਆਪ ਨਵੀਆਂ ਪੋਸਟਾਂ ਬਲੌਗ 'ਤੇ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰੇਗਾ।</p>
+                </div>
+                <button id="sync-all-social-btn" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-4 py-2.5 rounded-xl shrink-0 cursor-pointer">
+                  <i data-lucide="refresh-cw" class="w-3.5 h-3.5" id="sync-all-icon"></i>
+                  <span>ਹੁਣੇ ਸਿੰਕ ਕਰੋ (Sync All Now)</span>
+                </button>
+              </div>
+
+              <form id="social-source-form" class="grid grid-cols-1 md:grid-cols-12 gap-3 items-end">
+                <div class="md:col-span-3">
+                  <label class="block text-[11px] text-slate-300 font-semibold mb-1">ਪਲੇਟਫਾਰਮ (Platform)</label>
+                  <select id="social-platform-select" class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3 py-2.5 text-xs text-slate-100 focus:outline-none focus:border-kesari-400">
+                    <option value="youtube">▶️ YouTube Channel / Video</option>
+                    <option value="facebook">📘 Facebook Page / Post / RSS</option>
+                    <option value="instagram">📸 Instagram Profile / Post / RSS</option>
+                  </select>
+                </div>
+                <div class="md:col-span-3">
+                  <label class="block text-[11px] text-slate-300 font-semibold mb-1">ਨਾਮ / ਲੇਬਲ (Label)</label>
+                  <input type="text" id="social-label-input" placeholder="ਜਿਵੇਂ: Official YouTube" class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3 py-2.5 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400">
+                </div>
+                <div class="md:col-span-4">
+                  <label class="block text-[11px] text-slate-300 font-semibold mb-1">ਲਿੰਕ (URL) *</label>
+                  <input type="url" id="social-url-input" required placeholder="https://www.youtube.com/@..." class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3 py-2.5 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400">
+                </div>
+                <div class="md:col-span-2">
+                  <button type="submit" class="w-full bg-kesari-500 hover:bg-kesari-600 text-royal-950 font-bold text-xs py-2.5 px-4 rounded-xl cursor-pointer">
+                    Save & Sync
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Configured Social Sources List -->
+            <div class="space-y-3">
+              <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Configured Social Sources</h5>
+              <div id="admin-social-sources-list" class="space-y-2.5">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB B: MANUAL BLOG POST EDITOR -->
+          <div id="admin-tab-editor" class="admin-tab-panel hidden">
+            <form id="manual-blog-form" class="bg-royal-950/70 border border-slate-800 rounded-2xl p-5 space-y-4">
+              <input type="hidden" id="blog-edit-id" value="">
+              <div class="flex items-center justify-between">
+                <h4 id="blog-editor-heading" class="font-gurmukhi font-bold text-base text-kesari-400">ਨਵੀਂ ਬਲੌਗ ਪੋਸਟ ਲਿਖੋ (Write Manual Post)</h4>
+                <button type="button" id="reset-blog-editor-btn" class="hidden text-xs text-slate-400 hover:text-white underline cursor-pointer">Cancel Edit</button>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs text-slate-300 font-semibold mb-1">ਸਿਰਲੇਖ / Title *</label>
+                  <input type="text" id="blog-title-input" required placeholder="ਪੋਸਟ ਦਾ ਸਿਰਲੇਖ..." class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-kesari-400">
+                </div>
+                <div>
+                  <label class="block text-xs text-slate-300 font-semibold mb-1">ਸ਼੍ਰੇਣੀ / Category</label>
+                  <input type="text" id="blog-category-input" value="Official Update" placeholder="e.g. Official Statement, Punjab Rights" class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-kesari-400">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs text-slate-300 font-semibold mb-1">ਤਸਵੀਰ URL (Optional Image URL)</label>
+                  <input type="url" id="blog-media-input" placeholder="https://..." class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-kesari-400">
+                </div>
+                <div>
+                  <label class="block text-xs text-slate-300 font-semibold mb-1">ਬਾਹਰੀ ਲਿੰਕ (Optional FB/IG/YT Link)</label>
+                  <input type="url" id="blog-source-url-input" placeholder="https://..." class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-kesari-400">
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs text-slate-300 font-semibold mb-1">ਪੂਰਾ ਵੇਰਵਾ / Content *</label>
+                <textarea id="blog-content-input" rows="5" required placeholder="ਬਲੌਗ ਪੋਸਟ ਦਾ ਪੂਰਾ ਵੇਰਵਾ ਇੱਥੇ ਲਿਖੋ..." class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 focus:outline-none focus:border-kesari-400"></textarea>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                <div class="flex items-center gap-5 text-xs text-slate-300">
+                  <label class="flex items-center gap-2 cursor-pointer">
+                    <span>Status:</span>
+                    <select id="blog-status-select" class="bg-royal-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-kesari-400 font-bold">
+                      <option value="published">Published (Live)</option>
+                      <option value="draft">Draft (Hidden)</option>
+                    </select>
+                  </label>
+                  <label class="flex items-center gap-2 cursor-pointer">
+                    <input type="checkbox" id="blog-pinned-checkbox" class="rounded accent-kesari-500">
+                    <span>📌 Pin to Top</span>
+                  </label>
+                </div>
+
+                <button type="submit" id="save-blog-post-btn" class="bg-gradient-to-r from-kesari-500 to-amber-500 hover:from-kesari-600 hover:to-amber-600 text-royal-950 font-extrabold text-xs px-6 py-3 rounded-xl shadow-lg cursor-pointer">
+                  ਪ੍ਰਕਾਸ਼ਿਤ ਕਰੋ / Publish Post
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- TAB C: MANAGE ALL POSTS (TOTAL CONTROL) -->
+          <div id="admin-tab-manage" class="admin-tab-panel hidden space-y-3">
+            <div class="flex items-center justify-between">
+              <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">All Blog Posts (Published + Drafts + Auto-Synced)</h5>
+              <button id="admin-refresh-posts-btn" class="text-xs text-kesari-400 hover:underline cursor-pointer">Refresh List</button>
+            </div>
+            <div id="admin-blog-list" class="space-y-2.5">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <!-- TAB D: REGISTERED SUPPORTERS LIST (EDIT / BLOCK / DELETE) -->
+          <div id="admin-tab-supporters" class="admin-tab-panel hidden space-y-4">
+            
+            <!-- Inline Edit Supporter Box (Hidden until Edit clicked) -->
+            <form id="admin-supporter-edit-form" class="hidden bg-royal-950/90 border border-kesari-500/40 rounded-2xl p-4 space-y-3">
+              <input type="hidden" id="admin-sup-edit-id">
+              <div class="flex items-center justify-between">
+                <h5 class="text-xs font-bold text-kesari-400 uppercase tracking-wider">Edit Supporter Record</h5>
+                <button type="button" id="admin-sup-edit-cancel" class="text-xs text-slate-400 hover:text-white underline cursor-pointer">Cancel</button>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                <input type="text" id="admin-sup-name" required placeholder="Full Name" class="bg-royal-900 border border-slate-700 rounded-xl px-3 py-2 text-xs text-slate-100 focus:outline-none focus:border-kesari-400">
+                <input type="text" id="admin-sup-phone" required placeholder="Phone Number" class="bg-royal-900 border border-slate-700 rounded-xl px-3 py-2 text-xs text-slate-100 focus:outline-none focus:border-kesari-400">
+                <input type="text" id="admin-sup-city" required placeholder="City" class="bg-royal-900 border border-slate-700 rounded-xl px-3 py-2 text-xs text-slate-100 focus:outline-none focus:border-kesari-400">
+                <select id="admin-sup-choice" class="bg-royal-900 border border-slate-700 rounded-xl px-3 py-2 text-xs text-slate-100 focus:outline-none focus:border-kesari-400">
+                  <option value="Yes - Independent Punjab">Yes - Independent Punjab</option>
+                  <option value="Yes - Federal Autonomy & Water Rights">Yes - Federal Autonomy & Water Rights</option>
+                  <option value="Support Khadoor Sahib MP & Prisoner Rights">Support Khadoor Sahib MP & Prisoner Rights</option>
+                </select>
+              </div>
+              <div class="flex flex-col sm:flex-row gap-3 items-center">
+                <input type="text" id="admin-sup-message" placeholder="Message / Slogan (optional)" class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3 py-2 text-xs text-slate-100 focus:outline-none focus:border-kesari-400">
+                <button type="submit" class="w-full sm:w-auto shrink-0 bg-kesari-500 hover:bg-kesari-600 text-royal-950 font-bold text-xs px-5 py-2 rounded-xl cursor-pointer">
+                  Save Changes
+                </button>
+              </div>
+            </form>
+
+            <!-- Search & Status Filter Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-2 flex-wrap">
+                <input type="text" id="admin-sup-search" placeholder="Search name, phone, city..." class="bg-royal-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-kesari-400 w-52">
+                <select id="admin-sup-status-filter" class="bg-royal-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-kesari-400">
+                  <option value="all">All Supporters</option>
+                  <option value="active">Active Only</option>
+                  <option value="blocked">Blocked Only</option>
+                </select>
+              </div>
+              <div class="flex flex-wrap items-center gap-2.5">
+                <span class="text-xs text-slate-400">Total: <strong id="admin-sup-count" class="text-kesari-400">0</strong></span>
+                <button id="admin-export-excel-btn" class="inline-flex items-center gap-1 bg-emerald-700/80 hover:bg-emerald-600 text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-emerald-500/40 cursor-pointer">
+                  <i data-lucide="file-spreadsheet" class="w-3.5 h-3.5"></i> Excel
+                </button>
+                <button id="admin-export-pdf-btn" class="inline-flex items-center gap-1 bg-red-800/80 hover:bg-red-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-red-500/40 cursor-pointer">
+                  <i data-lucide="file-down" class="w-3.5 h-3.5"></i> PDF
+                </button>
+                <button id="admin-refresh-supporters-btn" class="text-xs text-kesari-400 hover:underline cursor-pointer">Refresh List</button>
+              </div>
+            </div>
+
+            <!-- Registered Supporters List -->
+            <div id="admin-supporters-list" class="space-y-2">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <!-- TAB E: MANAGE NEWS LINKS (ADD MANUALLY & DELETE) -->
+          <div id="admin-tab-news" class="admin-tab-panel hidden space-y-5">
+            <div class="bg-royal-950/70 border border-slate-800 rounded-2xl p-5 space-y-4">
+              <div>
+                <h4 class="font-gurmukhi font-bold text-base text-kesari-400">ਨਵੀਂ ਖ਼ਬਰ ਦਾ ਲਿੰਕ ਪਾਓ (Add News Link Manually)</h4>
+                <p class="text-xs text-slate-400 font-gurmukhi mt-0.5">
+                  The Tribune, PTC News, Babushahi News ਅਤੇ Rozana Spokesman ਤੋਂ ਹਰੇਕ ਵਿੱਚੋਂ ਸਿਰਫ਼ 2-2 ਮੁੱਖ ਖ਼ਬਰਾਂ ਵੈੱਬਸਾਈਟ 'ਤੇ ਪ੍ਰਦਰਸ਼ਿਤ ਹੁੰਦੀਆਂ ਹਨ।
+                </p>
+              </div>
+
+              <form id="admin-news-form" class="space-y-3">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+                  <div class="md:col-span-4">
+                    <label class="block text-[11px] text-slate-300 font-semibold mb-1">ਨਿਊਜ਼ ਵੈੱਬਸਾਈਟ (Portal) *</label>
+                    <select id="admin-news-source" class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3 py-2.5 text-xs text-slate-100 focus:outline-none focus:border-kesari-400">
+                      <option value="tribune">The Tribune (Punjab)</option>
+                      <option value="ptc">PTC News</option>
+                      <option value="babushahi">Babushahi News</option>
+                      <option value="spokesman">Rozana Spokesman</option>
+                    </select>
+                  </div>
+                  <div class="md:col-span-5">
+                    <label class="block text-[11px] text-slate-300 font-semibold mb-1">ਖ਼ਬਰ ਦਾ ਲਿੰਕ (Article URL) *</label>
+                    <input type="url" id="admin-news-link" required placeholder="https://www.tribuneindia.com/..." class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3 py-2.5 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400">
+                  </div>
+                  <div class="md:col-span-3">
+                    <label class="block text-[11px] text-slate-300 font-semibold mb-1">ਸ਼੍ਰੇਣੀ (Category)</label>
+                    <input type="text" id="admin-news-category" value="Breaking News" placeholder="e.g. Punjab News" class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3 py-2.5 text-xs text-slate-100 focus:outline-none focus:border-kesari-400">
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-end">
+                  <div class="md:col-span-5">
+                    <label class="block text-[11px] text-slate-300 font-semibold mb-1">ਸਿਰਲੇਖ (Title - Optional, auto-fetches if blank)</label>
+                    <input type="text" id="admin-news-title" placeholder="ਖ਼ਬਰ ਦਾ ਸਿਰਲੇਖ (ਜਾਂ ਖਾਲੀ ਛੱਡੋ)..." class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3 py-2.5 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400">
+                  </div>
+                  <div class="md:col-span-5">
+                    <label class="block text-[11px] text-slate-300 font-semibold mb-1">ਸੰਖੇਪ ਵੇਰਵਾ (Summary - Optional)</label>
+                    <input type="text" id="admin-news-summary" placeholder="ਖ਼ਬਰ ਬਾਰੇ ਸੰਖੇਪ ਜਾਣਕਾਰੀ..." class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3 py-2.5 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400">
+                  </div>
+                  <div class="md:col-span-2">
+                    <button type="submit" class="w-full bg-kesari-500 hover:bg-kesari-600 text-royal-950 font-bold text-xs py-2.5 px-4 rounded-xl cursor-pointer">
+                      Add News Link
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+
+            <!-- Saved News Articles List -->
+            <div class="flex items-center justify-between">
+              <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Saved News Links (Top 2 per outlet shown live)</h5>
+              <button id="admin-refresh-news-btn" class="text-xs text-kesari-400 hover:underline cursor-pointer">Refresh List</button>
+            </div>
+            <div id="admin-news-list" class="space-y-2">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <!-- TAB F: GOOGLE ADSENSE / ADMOB & META TAGS -->
+          <div id="admin-tab-ads" class="admin-tab-panel hidden space-y-5">
+            
+            <!-- Quick Links to AdMob & Google AdSense Approval -->
+            <div class="bg-royal-950/70 border border-kesari-500/30 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h4 class="font-gurmukhi font-bold text-base text-kesari-400">Google AdMob & AdSense Approval Console</h4>
+                <p class="text-xs text-slate-400 mt-0.5">
+                  Configure your Publisher ID (`ca-pub-...`) below to automatically inject the `google-adsense-account` meta tag and `/ads.txt` for approval.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 shrink-0">
+                <a id="admin-admob-console-link" href="https://admob.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold px-3.5 py-2 rounded-xl">
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i> admob.google.com
+                </a>
+                <a id="admin-adsense-approval-link" href="https://www.google.com/adsense" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-3.5 py-2 rounded-xl">
+                  <i data-lucide="check-circle" class="w-3.5 h-3.5"></i> AdSense Approval
+                </a>
+                <a href="/ads.txt" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-royal-800 hover:bg-royal-700 text-kesari-300 border border-slate-700 text-xs font-bold px-3 py-2 rounded-xl">
+                  View /ads.txt
+                </a>
+              </div>
+            </div>
+
+            <!-- Ads & Meta Settings Form -->
+            <form id="admin-ads-form" class="bg-royal-950/70 border border-slate-800 rounded-2xl p-5 space-y-4">
+              <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <span class="text-xs font-bold text-slate-200 uppercase tracking-wider">AdSense / AdMob & Meta Configuration</span>
+                <label class="flex items-center gap-2 text-xs font-bold text-emerald-400 cursor-pointer">
+                  <input type="checkbox" id="admin-ads-enabled" class="rounded accent-emerald-500">
+                  <span>Enable Ads on Website</span>
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-[11px] text-slate-300 font-semibold mb-1">Google AdSense / AdMob Publisher ID (for Meta & ads.txt)</label>
+                  <input type="text" id="admin-ads-publisher-id" placeholder="ca-pub-1234567890123456" class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400 font-mono">
+                </div>
+                <div>
+                  <label class="block text-[11px] text-slate-300 font-semibold mb-1">AdMob App ID (Optional)</label>
+                  <input type="text" id="admin-ads-admob-app-id" placeholder="ca-app-pub-1234567890123456~1234567890" class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400 font-mono">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-[11px] text-slate-300 font-semibold mb-1">admob.google.com Link</label>
+                  <input type="url" id="admin-ads-admob-link" value="https://admob.google.com" class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-xs text-slate-100 focus:outline-none focus:border-kesari-400">
+                </div>
+                <div>
+                  <label class="block text-[11px] text-slate-300 font-semibold mb-1">Approved Google AdSense Link</label>
+                  <input type="url" id="admin-ads-adsense-link" value="https://www.google.com/adsense" class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-xs text-slate-100 focus:outline-none focus:border-kesari-400">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-[11px] text-slate-300 font-semibold mb-1">Google Site Verification Meta Content</label>
+                  <input type="text" id="admin-ads-verification" placeholder="Verification code for google-site-verification meta tag" class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400">
+                </div>
+                <div>
+                  <label class="block text-[11px] text-slate-300 font-semibold mb-1">AdSense Banner Slot ID (Optional)</label>
+                  <input type="text" id="admin-ads-top-slot" placeholder="e.g. 9876543210" class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3.5 py-2.5 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400 font-mono">
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-[11px] text-slate-300 font-semibold mb-1">Custom ads.txt Content (Optional - auto-generated from Publisher ID if blank)</label>
+                <textarea id="admin-ads-txt-custom" rows="2" placeholder="google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0" class="w-full bg-royal-900 border border-slate-700 rounded-xl px-3.5 py-2 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-kesari-400 font-mono"></textarea>
+              </div>
+
+              <div class="border-t border-slate-800 pt-4 space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold text-kesari-400">Custom Sponsor / Ad Banner (Optional)</span>
+                  <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer">
+                    <input type="checkbox" id="admin-custom-banner-enabled" class="rounded accent-kesari-500">
+                    <span>Show Custom Banner</span>
+                  </label>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                  <input type="text" id="admin-custom-banner-title" placeholder="Banner Title" class="bg-royal-900 border border-slate-700 rounded-xl px-3 py-2 text-xs text-slate-100">
+                  <input type="url" id="admin-custom-banner-image" placeholder="Banner Image URL (https://...)" class="bg-royal-900 border border-slate-700 rounded-xl px-3 py-2 text-xs text-slate-100">
+                  <input type="url" id="admin-custom-banner-url" placeholder="Target Link URL (https://...)" class="bg-royal-900 border border-slate-700 rounded-xl px-3 py-2 text-xs text-slate-100">
+                </div>
+              </div>
+
+              <div class="flex justify-end pt-2">
+                <button type="submit" class="bg-gradient-to-r from-kesari-500 to-amber-500 hover:from-kesari-600 hover:to-amber-600 text-royal-950 font-extrabold text-xs px-6 py-2.5 rounded-xl shadow-lg cursor-pointer">
+                  Save AdSense & Meta Settings
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Notification Toast Container -->
+  <div id="toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col gap-3 pointer-events-none"></div>
+
+  <!-- App Client Scripts -->
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "name": "waris-punjab-de",
+  "version": "1.0.0",
+  "description": "Official Web Platform for Waris Punjab De - Amritpal Singh Khalsa: Support Poll, Real-time Supporters Registry, and Live Punjab News",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node scripts/seed.js",
+    "test-db": "node scripts/test-db.js"
+  },
+  "keywords": [
+    "waris-punjab-de",
+    "amritpal-singh-khalsa",
+    "punjab",
+    "poll",
+    "realtime",
+    "mysql"
+  ],
+  "author": "Waris Punjab De Digital Wing",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6",
+    "rss-parser": "^3.13.0",
+    "ws": "^8.23.0"
+  }
+}
