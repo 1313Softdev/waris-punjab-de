@@ -10,8 +10,21 @@
   --royal-dark: #0a1428;
 }
 
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
 body {
   font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
 }
 
 /* Custom Scrollbar */
